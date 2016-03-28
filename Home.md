@@ -1,6 +1,6 @@
 ## Welcome to the MyOctopus Hardware Components wiki!
+![Imgur](http://i.imgur.com/Q8D82cV.png)
 
-![logo](http://4.bp.blogspot.com/-7fqLH4KRemk/VaDQPEalsoI/AAAAAAAAAIw/6yRAhHkeEkw/s1600/myOctupus002-08logoonly.png)
 --  
 
 
@@ -13,5 +13,5 @@ Here is description, list of features and capabilities and specs for each compon
 
 
 
-![Imgur](http://i.imgur.com/IDrqFWA.jpg)  
+![logo](http://4.bp.blogspot.com/-7fqLH4KRemk/VaDQPEalsoI/AAAAAAAAAIw/6yRAhHkeEkw/s1600/myOctupus002-08logoonly.png)
   [myoctopus.io](www.myoctopus.io)
