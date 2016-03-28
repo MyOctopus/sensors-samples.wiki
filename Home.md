@@ -1,10 +1,12 @@
-## Welcome to the MyOctopus Hardware Components wiki!
 ![Imgur](http://i.imgur.com/Q8D82cV.png)
 
 --  
+## Welcome to the MyOctopus Hardware Components wiki!
 
 
-Here is description, list of features and capabilities and specs for each component.  
+this wiki contains a description, list of features and capabilities and specs for each component. 
+
+Please use the sidebar to navigate 
 
 * [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
 
