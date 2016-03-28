@@ -1,10 +1,10 @@
 ![Imgur](http://i.imgur.com/Q8D82cV.png)
 
 --  
-## Welcome to the MyOctopus Hardware Components wiki!
+### Welcome to the MyOctopus Hardware Components wiki!
 
 
-this wiki contains a description, list of features and capabilities and specs for each component. 
+This wiki contains a description, list of features and capabilities and specs for each component. 
 
 Please use the sidebar to navigate 
 
