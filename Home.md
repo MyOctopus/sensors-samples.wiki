@@ -6,6 +6,8 @@
 
 Here is description, list of features and capabilities and specs for each component.  
 
+* [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
+
 --  
     
 ### These components are on sale at [Tindie](https://www.tindie.com/stores/MyOctopus/)
