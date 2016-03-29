@@ -47,8 +47,8 @@ In creating this board, we had to solve these problems:
   
 ####LINKS:  
 how-to  
-[datasheet](http://www.ti.com/lit/ds/symlink/opt3001.pdf)  
-[datasheet](http://www.ti.com/lit/an/sbea002/sbea002.pdf)  
+[datasheet OPT3001](http://www.ti.com/lit/ds/symlink/opt3001.pdf)  
+[datasheet SBEA002](http://www.ti.com/lit/an/sbea002/sbea002.pdf)  
 
 
 [python-libmra](https://github.com/MyOctopus/sensors-samples)  
