@@ -43,5 +43,4 @@ The Freedom to Innovate Your Own Home ~ The Power to Create the Smart-Home of yo
 ----
 
 
-http://i.imgur.com/OnNBt0M.png
 
