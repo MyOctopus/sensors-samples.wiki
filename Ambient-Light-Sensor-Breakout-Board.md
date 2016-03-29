@@ -28,21 +28,24 @@ SPECS:
 -----  
 
 ###**DIMENSIONS:**
-  Sensor Board 11mm x 11mm
-  OPT3001 Lux Meter: Small-Form Factor: 2.0 mm × 2.0 mm × 0.65 mm
+  **Sensor Board:** 11mm x 11mm  
+  **OPT3001 Lux Meter:** Small-Form Factor: 2.0 mm × 2.0 mm × 0.65 mm
   -------------------------------------------------
 
 
 ####WHY BUY THIS BOARD?
-It is a custom board created for MyOctopus Open Source Smart Home.  It measures   . 
+It is a custom board created for MyOctopus Open Source Smart Home.  It measures the light modulation and light levels in your environment, enabling you to schedule and control electric lights.
+
+The available I2C config: **0x44 0x45 0x46 0x47** allow you to easily connect to the i2c BUS of your microcontroller or breakout board & to easily read data from it.
 
 In creating this board, we had to solve these problems:
 
 
 ####DATA COMES OFF VIA:
-[ways to get data off - i2c]
+i2c
 
 ####EXAMPLES:  
+Lights can be configured to go off when the ambient light in a room goes above a certain lux threshold, thus saving you money on energy bills.
   
   
 ####LINKS:  
