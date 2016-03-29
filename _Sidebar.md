@@ -7,7 +7,7 @@
   
 * [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
 * [Ambient Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/_new)  
-* [IR Light Sensor]()
+* [Infrared Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Infrared-Sensor)
 * [Pressure Sensor]()
 * [3D Touchpad / Gesture Sensor]()
 * [Gyroscope / Accelerometer]()
