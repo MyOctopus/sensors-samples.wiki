@@ -8,15 +8,15 @@
 * [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
 * [Ambient Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/_new)  
 * [Infrared Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Infrared-Sensor)
-* [Pressure Sensor]()
-* [3D Touchpad / Gesture Sensor]()
-* [Gyroscope / Accelerometer]()
+* [Pressure Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Pressure-Sensor)
+* [3D Touchpad / Gesture Sensor](https://github.com/MyOctopus/sensors-samples/wiki/3D-Touchpad)
+* [Gyroscope / Accelerometer](https://github.com/MyOctopus/sensors-samples/wiki/Gyroscope---Accelerometer)
   
 ---
 ######COMPONENTS
 ---
   
-* [Voltage Level Shifter]()
+* [Voltage Level Shifter](https://github.com/MyOctopus/sensors-samples/wiki/Voltage-Level-Translator)
 
 ---
 ######BREAKOUT BOARDS
