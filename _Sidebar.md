@@ -6,7 +6,7 @@
 ---  
   
 * [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
-* [Ambient Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/_new)  
+* [Ambient Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Ambient-Light-Sensor-Breakout-Board)  
 * [Infrared Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Infrared-Sensor)
 * [Pressure Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Pressure-Sensor)
 * [3D Touchpad / Gesture Sensor](https://github.com/MyOctopus/sensors-samples/wiki/3D-Touchpad)
