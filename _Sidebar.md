@@ -6,23 +6,23 @@
 ---  
   
 * [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
-* Ambient Light Sensor
-* IR Light Sensor
-* Pressure Sensor
-* 3D Touchpad / Gesture Sensor
-* Gyroscope / Accelerometer
+* [Ambient Light Sensor](https://github.com/MyOctopus/sensors-samples/wiki/_new)  
+* [IR Light Sensor]()
+* [Pressure Sensor]()
+* [3D Touchpad / Gesture Sensor]()
+* [Gyroscope / Accelerometer]()
   
 ---
 ######COMPONENTS
 ---
   
-* Voltage Level Shifter
+* [Voltage Level Shifter]()
 
 ---
 ######BREAKOUT BOARDS
 ---
-*  Mainboard A
-*  Mainboard B  
+*  [Mainboard A]()
+*  [Mainboard B]()  
   
 
 --- 
