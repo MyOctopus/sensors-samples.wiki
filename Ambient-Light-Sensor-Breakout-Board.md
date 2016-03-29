@@ -24,6 +24,7 @@ SPECS:
 - 5.5-V Tolerant I/O  
 - Flexible Interrupt System  
 - Available I2C config: **0x44 0x45 0x46 0x47**  
+  
 -----  
 
 ###**DIMENSIONS:**
@@ -32,21 +33,23 @@ SPECS:
   -------------------------------------------------
 
 
-WHY BUY THIS BOARD?
+####WHY BUY THIS BOARD?
 It is a custom board created for MyOctopus Open Source Smart Home.  It measures   . 
 
 In creating this board, we had to solve these problems:
 
 
-DATA COMES OFF VIA:
+####DATA COMES OFF VIA:
 [ways to get data off - i2c]
 
-examples:
+####EXAMPLES:  
+  
+  
+####LINKS:  
+how-to  
+[datasheet](http://www.ti.com/lit/ds/symlink/opt3001.pdf)  
+[datasheet](http://www.ti.com/lit/an/sbea002/sbea002.pdf)  
 
-
-LINKS
-how-to
-[datasheet]()  
 
 [python-libmra](https://github.com/MyOctopus/sensors-samples)  
 
