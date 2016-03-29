@@ -1,40 +1,44 @@
 ----
 
-##MyOctopus Smart Home Maker  Open-Source Components  
+##MyOctopus Open-Source Components  
 ---
 
-####DESCRIPTION  
+####DESCRIPTION
+MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW).
+
+#####WHY BUY THIS BOARD?  
+This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform. 
+We created it to allow our AI / ML to monitor the ambient temperature in the environment and to easily access and store data readouts from the sensors. 
+
+* The chip is mounted on a thin light PCB board.
+* Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
+* It can operate in high-speed.
+* On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [i2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.
   
-This infrared light sensor contains a TMP007 fully integrated microelectro-mechanical system (MEMS) sensor that measures the temperature of an object without direct contact.  The thermopile absorbs passive infrared energy from an object at wavelengths between 4 µm to 16 µm within the end-user defined field of view.  
+#####CHIP DETAILS:  
+This infrared light sensor contains the Texas Instruments [TMP007](http://www.ti.com/product/TMP007/datasheet/detailed_description#SBOS685692) chip, a fully integrated microelectro-mechanical system (MEMS) sensor that measures the  detects the temperature of a remote object by its infrared (IR) emission.  
+
+The Infrared thermopile sensor is specified to operate from –40°C to +125°C. It is possible to measure object temperature beyond the device operating range as long as the device itself does not exceed the operating temperature range (–40°C to +125°C).
 
 ---    
-####SPECS:  
+#####SPECS:  
 
 - Integrated MEMS Thermopile for Noncontact Temperature Sensing
 - 14-Bit Local Temperature Sensor for Cold Junction Reference
    * ±1°C (max) from 0°C to +60°C
    * ±1.5°C (max) from –40°C to +125°C
-- Available I2C addresses: **0x40 0x41 0x44 0x45**
+- 4 available I2C addresses: **0x40 0x41 0x44 0x45**
   
 ---  
 ####DIMENSIONS:
-Sensor board: 11mm x 11mm 
+**Sensor board:** 11mm x 11mm  
+**TMP007:** 1.90 mm × 1.90 mm  
   
 ---
-####WHY BUY THIS BOARD?
-It is a custom board created for MyOctopus Open Source Smart Home.  It measures   . 
-
-In creating this board, we had to solve these problems:
-
-####FEATURES:
-
-
-
-####DATA COMES OFF VIA:
-[ways to get data off - i2c]
 
 ###EXAMPLES
 
+---
 ###LINKS
 
 * [datasheet](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
@@ -49,7 +53,3 @@ In creating this board, we had to solve these problems:
 The Freedom to Innovate Your Own Home ~ The Power to Create the Smart-Home of your Dreams
 
 ----
-
-
-![](http://i.imgur.com/OnNBt0M.png)
-
