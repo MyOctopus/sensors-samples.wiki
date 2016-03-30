@@ -3,7 +3,8 @@
 ##MyOctopus Open-Source Components  
 ---
 
-MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW).
+MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW). 
+--- 
 
 #####WHY BUY THIS BOARD?  
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform. 
@@ -12,8 +13,15 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 * The chip is mounted on a thin light PCB board.
 * Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
 * It can operate in high-speed.
-* On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [i2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.
+* On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [i2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.  
+- 4 available I2C addresses: **0x40 0x41 0x44 0x45**
   
+---  
+####DIMENSIONS:
+**Sensor board:** 11mm x 11mm  
+**TMP007:** 1.90 mm × 1.90 mm  
+  
+---
 #####CHIP DETAILS:  
 This infrared light sensor contains the Texas Instruments [TMP007](http://www.ti.com/product/TMP007/datasheet/detailed_description#SBOS685692) chip, a fully integrated microelectro-mechanical system (MEMS) sensor that measures the  detects the temperature of a remote object by its infrared (IR) emission.  
 
@@ -26,29 +34,27 @@ The Infrared thermopile sensor is specified to operate from –40°C to +125°C.
 - 14-Bit Local Temperature Sensor for Cold Junction Reference
    * ±1°C (max) from 0°C to +60°C
    * ±1.5°C (max) from –40°C to +125°C
-- 4 available I2C addresses: **0x40 0x41 0x44 0x45**
+
   
+---
+####EXAMPLES  
+* measure and monitor 
+* something else
+  
+_We would like to know about the projects you come up with - please post on our forum pages_   
+
 ---  
-####DIMENSIONS:
-**Sensor board:** 11mm x 11mm  
-**TMP007:** 1.90 mm × 1.90 mm  
-  
----
-
-###EXAMPLES
-
----
 ###LINKS
 
+* [tutorial]()
 * [datasheet](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
 * [python-libmra](https://github.com/MyOctopus/sensors-samples)  
+* [Hackaday](https://hackaday.io/MyOctopus)
+* [Hackster.io](https://www.hackster.io/myoctopus1)   
   
-----
+---
 
-###SUPERCHARGE YOUR HOME-AUTOMATION PROJECTS
-----
+###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
+![](http://i.imgur.com/OnNBt0M.png)
 
-The Freedom to Innovate Your Own Home ~ The Power to Create the Smart-Home of your Dreams
-
-----
