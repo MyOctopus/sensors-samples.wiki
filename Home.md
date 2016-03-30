@@ -26,6 +26,7 @@ All parts are **[Open Source Hardware][2]** and always will be!
 > * We are also on **[Hackaday](https://hackaday.io/MyOctopus)**
 > * Schemata, pcb and detailed files are on * [CircuitHub](https://circuithub.com/explore?q=MyOctopus&tools=eagle,kicad,altium,circuitmaker)  
 >* We have an active **[Slack](http://www.myoctopus.io/#myoctopus-get-involved)** team if you want to dive deep into our ocean.  
+  
 --  
 
   [1]: http://www.myoctopus.io
