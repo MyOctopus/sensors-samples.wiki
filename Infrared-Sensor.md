@@ -3,7 +3,6 @@
 ##MyOctopus Open-Source Components  
 ---
 
-####DESCRIPTION
 MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW).
 
 #####WHY BUY THIS BOARD?  
@@ -21,7 +20,7 @@ This infrared light sensor contains the Texas Instruments [TMP007](http://www.ti
 The Infrared thermopile sensor is specified to operate from –40°C to +125°C. It is possible to measure object temperature beyond the device operating range as long as the device itself does not exceed the operating temperature range (–40°C to +125°C).
 
 ---    
-#####SPECS:  
+#####CHIP SPECS:  
 
 - Integrated MEMS Thermopile for Noncontact Temperature Sensing
 - 14-Bit Local Temperature Sensor for Cold Junction Reference
