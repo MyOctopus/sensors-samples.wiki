@@ -8,7 +8,7 @@ MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics
   
 ---
 ####WHY BUY THIS BOARD?
-It is a custom board created for the [MyOctopus](http://www.myoctopus.io) Open Source Smart Home platform.  It measures the light modulation and light levels in your environment, enabling you to schedule and control electric lights. We created it to measure and monitor the frequency of light in an indoor environment (see examples below for more ideas).  
+It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open Source Smart Home platform.  It measures the light modulation and light levels in your environment, enabling you to schedule and control electric lights. We created it to measure and monitor the frequency of light in an indoor environment (see examples below for more ideas).  
   
 * The chip is mounted on a thin light PCB board.
 * Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
