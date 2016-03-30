@@ -55,7 +55,6 @@ Please use our [forum]() for detailed help / advice /discussion, or to post your
 * [tutorial]()
 * [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
 * [CODE LIBRARIES python-libmra](https://github.com/MyOctopus/sensors-samples) 
-* [Hackaday](https://hackaday.io/MyOctopus)
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)   
   
 ---
