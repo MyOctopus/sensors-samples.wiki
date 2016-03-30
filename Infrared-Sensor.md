@@ -46,8 +46,10 @@ The Infrared thermopile sensor is specified to operate from –40°C to +125°C.
 _We would like to know about the projects you come up with - please post on our forum pages_   
 
 ---  
-###LINKS
-
+###LINKS  
+Any questions about purchase contact us here on the [Tindie Community](http://discuss.tindie.com/users/myoctopus/activity).  
+Please use our [forum]() for detailed help / advice /discussion, or to post your project.  
+  
 * [tutorial]()
 * [datasheet sbou143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
