@@ -1,12 +1,8 @@
 #####Please use the sidebar on the right to navigate this wiki  
 ---
 
->**TO CONTRIBUTE:** All contributions welcome!  We are especially looking for input into the areas of **mobile app dev**, **electronics**, **pcb boards**, **digital to analog conversion**, and **AI algorithms**.  
+>**TO CONTRIBUTE:** All contributions welcome!  We are especially looking for input into the areas of **mobile app dev**, **electronics**, **pcb boards**, **digital to analog conversion**, and **AI algorithms**.  Please email joinus@myoctopus.io.
   
->* Join us on **[Hackster.io](https://www.hackster.io/myoctopus1)** - you can follow us, post projects you make with our parts and join our community there.  
-> * We are also on **[Hackaday](https://hackaday.io/MyOctopus)**
-> * Schemata, pcb and detailed files are on * [CircuitHub](https://circuithub.com/explore?q=MyOctopus&tools=eagle,kicad,altium,circuitmaker)  
->* We have an active **[Slack](http://www.myoctopus.io/#myoctopus-get-involved)** team if you want to dive deep into our ocean.  
 
 --- 
 MyOctopus is completely open source, free to swim anywhere in the data ocean.  
