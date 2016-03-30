@@ -8,17 +8,10 @@
 ---
 
 ####Please use the sidebar to navigate.  
-This wiki contains a description, list of features and capabilities and specs for each component. 
+This wiki contains a description, list of features and capabilities and specs for each component.  
   
-######You can buy these parts on [Tindie](https://www.tindie.com/stores/MyOctopus/)  
+####You can buy these parts on [Tindie](https://www.tindie.com/stores/MyOctopus/)  
 We hope this solves a few problems for you and makes it easier to connect sensors to your projects  
-
-As Makers ourselves 
-### **We <3 Makers**
-   
-![OSHW logo](http://i.imgur.com/9edWCzS.png)
-  
-All parts are **[Open Source Hardware][2]** and always will be!  
   
 ---
 
@@ -26,7 +19,12 @@ All parts are **[Open Source Hardware][2]** and always will be!
 > * We are also on **[Hackaday](https://hackaday.io/MyOctopus)**
 > * Schemata, pcb and detailed files are on **[CircuitHub](https://circuithub.com/explore?q=MyOctopus&tools=eagle,kicad,altium,circuitmaker)**  
 >* We have an active **[Slack](http://www.myoctopus.io/#myoctopus-get-involved)** team if you want to dive deep into our ocean.  
+
 ---
+ ---   
+![OSHW logo](http://i.imgur.com/9edWCzS.png)
+  
+All parts are **[Open Source Hardware][2]** and always will be!  
   
 --  
 
