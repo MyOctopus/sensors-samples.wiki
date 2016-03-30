@@ -1,5 +1,5 @@
 ***
-#MyOctopus  
+![](http://i.imgur.com/OnNBt0M.png)  
   
 * [Hardware Home](https://github.com/MyOctopus/sensors-samples/wiki)  
   
