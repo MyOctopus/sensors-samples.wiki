@@ -49,7 +49,7 @@ _We would like to know about the projects you come up with - please post on our 
 ###LINKS
 
 * [tutorial]()
-* [datasheet](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
+* [datasheet sbou143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
 * [python-libmra](https://github.com/MyOctopus/sensors-samples)  
 * [Hackaday](https://hackaday.io/MyOctopus)
