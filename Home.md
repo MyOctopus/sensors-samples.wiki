@@ -9,8 +9,10 @@
 
 ####Please use the sidebar to navigate.  
 This wiki contains a description, list of features and capabilities and specs for each component.  
-  
+ 
+<a href="https://www.tindie.com/stores/MyOctopus/?ref=offsite_badges&utm_source=sellers_MyOctopus&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="We sell on Tindie" width="150" height="78"></a>  
 ####You can buy these parts on [Tindie](https://www.tindie.com/stores/MyOctopus/)  
+  
 We hope this solves a few problems for you and makes it easier to connect sensors to your projects  
   
 ---
