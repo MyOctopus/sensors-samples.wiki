@@ -1,5 +1,7 @@
 ***
-#MyOctopus 
+#MyOctopus  
+  
+* [Hardware Home](https://github.com/MyOctopus/sensors-samples/wiki)  
   
 ---    
 ######SENSORS
