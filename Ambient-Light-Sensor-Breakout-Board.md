@@ -30,7 +30,7 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 ####PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO OPT3001 Rev 1](http://i.imgur.com/R0fNPe3.jpg)  
-an example shows that 0x47 addr is selected
+**an example shows that 0x47 addr is selected**
 
 * 1.SDA
 * 2.SCL
@@ -39,14 +39,14 @@ an example shows that 0x47 addr is selected
 * 5.VDD
 
 
-| ADDR(X) |  ADDRESS (7-bit address)  |  Bin HEX |
+| ADR(X) |  ADDRESS (7-bit address)  |  Bin HEX |
 | :----------------------: | :----------------------:|:----------------------:| 
 | 3 | 1000100 | 0x44 |
 | 2 | 1000101 | 0x45 |
 | 1 | 1000110 | 0x46 |
 | 0 | 1000111 | 0x47 |  
 
-The state of the ADDR pin is sampled on every bus communication and must be driven or connected to the desired level before any activity on the interface occurs. Only one ADDR point must be soldered before initiate I2C.  
+The state of the ADDR point is sampled on every bus communication and must be driven or connected to the desired level before any activity on the interface occurs. Only one ADR point must be soldered before initiate I2C.  
 
 ---
 ####**CHIP DETAILS:**  
