@@ -28,12 +28,15 @@ We created it to measure and monitor humidity and temperature in the environment
 ####PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO HumTemp Rev 1](http://i.imgur.com/VTNGl2C.png)  
-  
-* 1.VDD
-* 2.GND
+
+* 1.SDA
+* 2.SCL
 * 3.NC
-* 4.SCL
-* 5.SDA
+* 5.VDD
+* 4.GND
+
+
+
 
 
 
