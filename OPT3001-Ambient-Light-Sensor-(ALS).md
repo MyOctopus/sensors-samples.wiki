@@ -105,6 +105,7 @@ The INT pin has an open-drain output, which requires the use of a pull-up resist
   
 ---
 ####EXAMPLES  
+* Drone senses 
 * Display Backlight Controls
 * Lighting Control Systems
 * Tablet and Notebook Computers
