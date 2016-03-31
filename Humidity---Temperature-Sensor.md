@@ -15,9 +15,15 @@ We created it to measure and monitor humidity and temperature in the environment
 * It can operate in full speed I2C 400kHz
 * This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming. 
 * Available I2C addresses: **0x40 0x41 0x42 0x43**  
-* Supply Voltage 3 V to 5 V__
-
+* Supply Voltage 3 V to 5 V
   
+---
+####DIMENSIONS:  
+  
+**Humidity Chip:** HDC1000  - 2.04 mm x 1.59 mm  
+**Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm  
+**Octagonal Sensor Board:**  - Diameter 11mm    
+
 ---  
 #####CHIP DETAILS:
 
@@ -49,15 +55,8 @@ range.
 
 
 [datasheet](http://www.ti.com/lit/ds/symlink/hdc1000.pdf)   
-
----
-####DIMENSIONS:  
   
-**Humidity Chip:** HDC1000  - 2.04 mm x 1.59 mm  
-**Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm  
-**Octagonal Sensor Board:**  - Diameter 11mm    
-
----
+---    
 ####EXAMPLES  
 * measure and monitor LINK
 * something else
