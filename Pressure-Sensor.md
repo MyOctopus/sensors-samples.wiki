@@ -35,7 +35,7 @@ temperature coefficient (TCO) of 1.5 Pa/K translates to a temperature drift of o
 
 **Measurement flow**
 
-The BMP280 measurement period consists of a temperature and pressure measurement with
+The BMP280 measurement period consists of a **temperature and pressure measurement** with
 selectable oversampling. After the measurement period, the data are passed through an
 optional IIR filter, which removes short-term fluctuations in pressure (e.g. caused by slamming a
 door). The flow is depicted in the diagram below. 
