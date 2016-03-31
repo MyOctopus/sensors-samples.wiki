@@ -60,8 +60,6 @@ range.
 
 ####PINOUT:
 
-![pinout ](https://www.dropbox.com/s/7iwyejvc2ya7ija/hdc1000.jpg?dl=0)
-
 * 1.VDD
 * 2.GND
 * 3.NC
