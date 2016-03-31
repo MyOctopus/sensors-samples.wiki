@@ -58,7 +58,9 @@ range.
   
 ---    
 
-####PINOUT:
+####PINOUT AND ADDRESS 
+
+https://www.dropbox.com/s/7iwyejvc2ya7ija/hdc1000.jpg?dl=0
 
 * 1.VDD
 * 2.GND
@@ -67,13 +69,11 @@ range.
 * 5.SDA
 
 
-#### HDC1000 ADDRESS
-
-` ADR1 ADR0 ADDRESS (7-bit address)
+ ADR1 ADR0 ADDRESS (7-bit address)
  0     0   1000000 0x40
  0     1   1000001 0x41
  1     0   1000010 0x42
- 1     1   1000011 0x43`
+ 1     1   1000011 0x43
 
 1 - soldered, 0 - open
 
