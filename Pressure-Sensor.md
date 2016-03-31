@@ -19,6 +19,7 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 * Pressure resolution 0.16 Pa
 * Temperature resolution 0.01°C
 * Current consumption 2.7μA @ 1 Hz sampling rate
+* Supply: 1.71V - 4.25V
 
   
 ---  
@@ -83,6 +84,7 @@ toys:
 * Digital interfaces I²C (up to 3.4 MHz)
 * Current consumption 2.7μA @ 1 Hz sampling rate
 * Temperature range -40 … +85 °C
+* Supply: 1.71V - 4.25V
 
 [datasheet]()   
 
@@ -92,6 +94,28 @@ toys:
 * Resistors / Capacitors: "0201" - 0.6 mm × 0.3 mm
 * BMP280 Package: 8-pin LGA metal-lid
 * BMP280 Footprint : 2.0 × 2.5 mm², height: 0.95 mm
+
+
+
+
+---
+####PINOUT AND ADDRESSES:   
+
+![Pinout Diag MO BMP280 Rev 1](http://i.imgur.com/Fmi2Ujw.png)  
+
+* 1.SDA
+* 2.SCL
+* 3.NC
+* 4.GND
+* 5.VDD
+
+
+| ADR0 |   ADDRESS (7-bit address)  |  Bin HEX |
+| :----------------------: | :----------------------:|:----------------------:|
+| 0 | 1110110 | 0x76 |
+| 1 | 1110111 | 0x77 |
+
+1 - soldered, 0 - open
 
 ---
 ####EXAMPLES  
