@@ -24,12 +24,16 @@ The chip does .
    
 ---
 #####CHIP SPECS:  
-  
-- 14 Bit Measurement Resolution
-- Relative Humidity Accuracy ±3%
-- Temperature Accuracy ±0.2°C 
-- Relative Humidity (RH) Operating Range 0% to 100%
-  
+
+**Supply Voltage 3 V to 5 V
+**14 Bit Measurement Resolution
+**Relative Humidity Accuracy ±3%
+**Temperature Accuracy ±0.2°C 
+**Relative Humidity (RH) Operating Range 0% to 100%
+**200 nA Sleep Mode Current
+**The HDC1000 is functional within the full -40°C to +125°C temperature range.
+
+
 [datasheet](http://www.ti.com/lit/ds/symlink/hdc1000.pdf)   
 
 ---
@@ -62,5 +66,4 @@ Please use our [forum]() for detailed help / advice /discussion, or to post your
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
 ---
-
 
