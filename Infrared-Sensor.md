@@ -83,11 +83,8 @@ spaces while using standard surface-mount assembly processes. Low power consumpt
 ####EXAMPLES  
 
 * Noncontact Temperature Sensing
-– Case Temperature
-– Laser Printers
-– Power Relays
-– Health and Beauty
-– HVAC Comfort Optimization
+* Case Temperature
+* HVAC Comfort Optimization
 * Gas Concentration
 * Flame Detection
   
