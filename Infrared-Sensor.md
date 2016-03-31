@@ -26,7 +26,7 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 ---
 ####PINOUT AND ADDRESSES:   
 
-https://www.dropbox.com/s/e3xyykoa76woect/TMP007.jpg?dl=0
+![Pinout Diag MO TMP007 Rev 1](http://i.imgur.com/js6Nvqk.jpg)  
 
 * 1.SDA
 * 2.SCL
