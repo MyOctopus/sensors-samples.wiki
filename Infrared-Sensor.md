@@ -49,6 +49,9 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 
 ---
 #####CHIP DETAILS:  
+  
+* [datasheet SBOU143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
+* [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
 
 The TMP007 is a fully-integrated microelectro-mechanical system (MEMS) thermopile sensor that
 measures the temperature of an object without direct contact. The thermopile absorbs passive infrared
@@ -73,8 +76,10 @@ temperature goes below the low limit.
 ![COMP Alert Mode MO TMP007 Rev 1](http://i.imgur.com/xPHK2sP.png)  
 
 * Approximately 50% of the energy sensed
-by the TMP007 is within a FOV (θ) = 90°.
+by the TMP007 is within a FOV (θ) = 90°.  
+  
 ![FOV MO TMP007 Rev 1](http://i.imgur.com/88X5U5q.png)  
+  
 
 ---    
 #####CHIP SPECS:  
@@ -95,8 +100,6 @@ by the TMP007 is within a FOV (θ) = 90°.
 – Active Current: 270 μA (typ)
 – 2-μA Shutdown (max)
 
-
-
   
 ---
 ####EXAMPLES  
@@ -107,22 +110,23 @@ by the TMP007 is within a FOV (θ) = 90°.
 * HVAC Comfort Optimization
 * Gas Concentration
 * Flame Detection
-  
-_We would like to know about the projects you come up with - please post on our forum pages_   
 
 ---  
-###LINKS  
+####LINKS  
 ---  
   
-#####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
-   
-* [tutorial]()
-* [datasheet sbou143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
-* [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
-* [python-libmra](https://github.com/MyOctopus/sensors-samples)  
-* [Hackaday](https://hackaday.io/MyOctopus)
-* [Hackster.io](https://www.hackster.io/myoctopus1)   
+####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
   
+* [datasheet SBOU143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
+* [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf) 
+* [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
+* [Hackaday](https://hackaday.io/MyOctopus)
+* [Hackster.io](https://www.hackster.io/myoctopus1)  
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
+* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
+* Tutorials coming soon - STAY TUNED!  
+  
+---
 ---  
   
 ####We want to know what you think of our parts and would LOVE to see what you make with them!   
@@ -130,6 +134,5 @@ _We would like to know about the projects you come up with - please post on our 
 ####Please give us a follow too. Thanks!  
   
 ---  
-
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
