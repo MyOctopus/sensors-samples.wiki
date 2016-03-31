@@ -18,6 +18,8 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 * Pressure range 300 … 1100 hPa
 * Pressure resolution 0.16 Pa
 * Temperature resolution 0.01°C
+* Current consumption 2.7μA @ 1 Hz sampling rate
+
   
 ---  
 #####CHIP DETAILS:
@@ -41,6 +43,35 @@ optional IIR filter, which removes short-term fluctuations in pressure (e.g. cau
 door). The flow is depicted in the diagram below. 
 
 ![measurement cycle MO BMP280 Rev 1](http://i.imgur.com/5bCtnrk.png)  
+
+
+BMP280 can be operated in three power modes
+* sleep mode
+* normal mode
+* forced mode
+
+Pressure and temperature measurement oversampling can be selected
+independently from 0 to 16 times oversampling (see chapter 3.3.1 and 3.3.2):
+* Temperature measurement
+* Ultra low power
+* Low power
+* Standard resolution
+* High resolution
+* Ultra high resolution
+
+
+In order to simplify the device usage and reduce the high number of possible combinations of
+power modes, oversampling rates and filter settings, Bosch Sensortec provides a proven set of
+recommendations for common use-cases in smart-phones, mobile weather stations or flying
+toys:
+* Handheld device low-power (e.g. smart phones running Android)
+* Handheld device dynamic (e.g. smart phones running Android)
+* Weather monitoring (setting with lowest power consumption)
+* Elevator / floor change detection
+* Drop detection
+* Indoor navigation
+
+
 
 ---
 #####CHIP SPECS:  
