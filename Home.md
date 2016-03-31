@@ -18,7 +18,7 @@ We hope this solves a few problems for you and makes it easier to connect sensor
 ---
 
 >* Join us on **[Hackster.io](https://www.hackster.io/myoctopus1)** - you can follow us, post projects you make with our parts and join our community there.  
-> * We are also on **[Hackaday](https://hackaday.io/MyOctopus)**
+> * We are also on **[Hackaday](https://hackaday.io/MyOctopus)** - you can follow here also and give Skulls for likes
 > * Schemata, pcb and detailed files are on **[CircuitHub](https://circuithub.com/explore?q=MyOctopus&tools=eagle,kicad,altium,circuitmaker)**  
 >* We have an active **[Slack](http://www.myoctopus.io/#myoctopus-get-involved)** team if you want to dive deep into our ocean.  
 
