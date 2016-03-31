@@ -101,6 +101,7 @@ by the TMP007 is within a FOV (θ) = 90°.
 ---
 ####EXAMPLES  
 
+* Drone senses 
 * Noncontact Temperature Sensing
 * Case Temperature
 * HVAC Comfort Optimization
