@@ -24,6 +24,20 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 **TMP007:** 1.90 mm × 1.90 mm  
   
 ---
+####PINOUT and address
+
+https://www.dropbox.com/s/e3xyykoa76woect/TMP007.jpg?dl=0
+
+ADR1 ADR0 SMBus ADDRESSES
+0     0    1000000 0x40
+0     1    1000001 0x41
+1     0    1000100 0x44
+1     1    1000101 0x45
+
+
+
+
+
 #####CHIP DETAILS:  
 This infrared light sensor contains the Texas Instruments [TMP007](http://www.ti.com/product/TMP007/datasheet/detailed_description#SBOS685692) chip, a fully integrated microelectro-mechanical system (MEMS) sensor that measures the  detects the temperature of a remote object by its infrared (IR) emission.  
 
@@ -61,4 +75,3 @@ Please use our [forum]() for detailed help / advice /discussion, or to post your
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
-
