@@ -121,7 +121,7 @@ by the TMP007 is within a FOV (θ) = 90°.
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf) 
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackaday](https://hackaday.io/MyOctopus)
-* [Hackster.io](https://www.hackster.io/myoctopus1)  
+* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-infrared-sensor-tmp007)  
 * More info on [i2c BUS](http://www.i2c-bus.org/)  
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
 * Tutorials coming soon - STAY TUNED!  
