@@ -67,8 +67,15 @@ range.
 * 5.SDA
 
 ####EXAMPLES  
-* measure and monitor LINK
-* something else
+
+* HVAC
+* Smart Thermostats and Room Monitors
+* White Goods
+* Printers
+* Handheld Meters
+* Automotive Windshield Defog
+* Wearable Devices
+* Mobile Devices
   
 __We want to see what you make with our parts!  Post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1) and please give us a follow too. Thanks!_    
 
