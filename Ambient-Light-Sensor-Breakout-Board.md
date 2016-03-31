@@ -4,7 +4,7 @@
 
 
 ---
-MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor the frequency of light in an indoor environment.  
+MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor the frequency of light in an indoor environment.  
   
 ---
 ####**WHY BUY THIS BOARD?**  
@@ -15,8 +15,12 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 * The chip is mounted on a thin light PCB board.
 * Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
 * It can operate in high-speed.
-* This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming.  
+* This sensor board has 4 addresses open, so you can connect directly on one to the I2C BUS, allowing easy data streaming.  
 * Available I2C config: **0x44 0x45 0x46 0x47**  
+* Wide Power-Supply Range: 1.6 V to 3.6 V
+* 5.5-V Tolerant I/O
+* Flexible Interrupt System
+* Measurements: 0.01 lux to 83k lux
   
 ---  
 ####DIMENSIONS:  
