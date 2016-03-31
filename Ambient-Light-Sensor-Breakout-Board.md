@@ -50,8 +50,7 @@ The state of the ADDR point is sampled on every bus communication and must be dr
 
 ---
 ####**CHIP DETAILS:**  
----
-  
+
 This sensor board uses the chip [OPT3001](http://www.ti.com/product/opt3001/technicaldocuments?HQS=TI-null-null-octopart-df-pf-null-wwe) from Texas Instruments. The OPT3001 is a sensor that measures the intensity of visible light. The spectral response of the sensor tightly matches the photopic response of the human eye and includes significant infrared rejection.
 
 The OPT3001 is a single-chip lux meter, measuring the intensity of light as visible by the human eye. The precision spectral response and strong IR rejection of the device enables the OPT3001 to accurately meter the intensity of light as seen by the human eye regardless of light source. The OPT3001 is designed for systems that create light-based experiences for humans, and an ideal preferred replacement for photodiodes, photoresistors, or other ambient light sensors with less human eye matching and IR rejection.
@@ -78,9 +77,13 @@ Measurements can be made from 0.01 lux up to 83k lux without manually selecting 
   
 ---
 ####EXAMPLES  
----  
-  
-* Measure and monitor light levels in an environment
+• Display Backlight Controls
+• Lighting Control Systems
+• Tablet and Notebook Computers
+• Thermostats and Home Automation Appliances
+• Point-of-Sale Terminals
+• Outdoor Traffic and Street Lights
+• Cameras
 * Lights can be configured to go off when the ambient light in a room goes above a certain lux threshold, thus saving you money on energy bills.
   
 ---   
