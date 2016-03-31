@@ -118,6 +118,7 @@ toys:
 ---
 
 ####EXAMPLES  
+* Drone senses 
 * Enhancement of GPS navigation (e.g. time-to-first-fix improvement, dead-reckoning, slope detection)
 * Indoor navigation (floor detection, elevator detection)
 * Outdoor navigation, leisure and sports applications
