@@ -59,10 +59,23 @@ spaces while using standard surface-mount assembly processes. Low power consumpt
 ---    
 #####CHIP SPECS:  
 
-- Integrated MEMS Thermopile for Noncontact Temperature Sensing
-- 14-Bit Local Temperature Sensor for Cold Junction Reference
+* Integrated MEMS Thermopile for Noncontact Temperature Sensing
+* 14-Bit Local Temperature Sensor for Cold Junction Reference
    * ±1°C (max) from 0°C to +60°C
    * ±1.5°C (max) from –40°C to +125°C
+
+* Integrated Math Engine
+– Directly Read Object Temperature
+– Programmable Alerts
+– Nonvolatile Memory for Storing Calibration Coefficients
+– Transient Correction
+
+* Low Power
+– Supply: 2.5 V to 5.5 V
+– Active Current: 270 μA (typ)
+– 2-μA Shutdown (max)
+
+
 
   
 ---
