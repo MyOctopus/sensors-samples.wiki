@@ -80,8 +80,10 @@ toys:
 
 ---
 ####DIMENSIONS:  
-
-Sensor board: 11mm x 11mm  
+Octagonal Sensor Board: - Diameter 11mm
+Resistors / Capacitors: "0201" - 0.6 mm × 0.3 mm
+BMP280 Package: 8-pin LGA metal-lid
+BMP280 Footprint : 2.0 × 2.5 mm², height: 0.95 mm
 
 ---
 ####EXAMPLES  
