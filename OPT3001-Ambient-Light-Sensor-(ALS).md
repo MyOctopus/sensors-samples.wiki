@@ -14,7 +14,7 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
   
 * The chip is mounted on a thin light PCB board.
 * Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
-* It can operate in high-speed.
+* Supports the transmission protocol for standard mode (up to 100 kHz), fast mode (up to 400 kHz), and high-speed mode (up to 2.6 MHz).
 * This sensor board has 4 addresses open, so you can connect directly on one to the I2C BUS, allowing easy data streaming.  
 * Available I2C config: **0x44 0x45 0x46 0x47**  
 * Wide Power-Supply Range: 1.6 V to 3.6 V
