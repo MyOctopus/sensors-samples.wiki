@@ -69,7 +69,7 @@ range.
 
 #### HDC1000 ADDRESS
 
-ADR1 ADR0 ADDRESS (7-bit address)
+*ADR1 ADR0 ADDRESS (7-bit address)
 * 0     0   1000000 0x40
 * 0     1   1000001 0x41
 * 1     0   1000010 0x42
