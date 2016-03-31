@@ -14,8 +14,8 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 
 * The chip is mounted on a thin light PCB board.
 * Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
-* It can operate in high-speed.
-* On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [i2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.  
+* It can operate in fast and fastplus (1 kHz to 1 MHz) and high-speed (1 MHz to 2.5 MHz)
+* On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [I2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.  
 - 4 available I2C addresses: **0x40 0x41 0x44 0x45**
   
 ---  
