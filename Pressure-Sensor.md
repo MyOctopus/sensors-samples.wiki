@@ -102,6 +102,7 @@ toys:
 
 
 ---
+
 #####CHIP SPECS:  
 * Pressure range 300 … 1100 hPa (equiv. to +9000…-500 m above/below sea level)
 * Package 8-pin LGA metal-lid Footprint : 2.0 × 2.5 mm², height: 0.95 mm
@@ -113,7 +114,7 @@ toys:
 * Temperature range -40 … +85 °C
 * Supply: 1.71V - 4.25V
 
-[datasheet]()   
+[datasheet](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
 
 ---
 
@@ -135,11 +136,11 @@ Any questions about purchase contact us here on the [Tindie Community](http://di
 Please use our [forum]() for detailed help / advice /discussion, or to post your project.  
 
 * [tutorial]()
-* [datasheet ]() 
+* [datasheet BMP280](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf) 
 * [CODE LIBRARIES python-libmra](https://github.com/MyOctopus/sensors-samples) 
 * [Hackaday](https://hackaday.io/MyOctopus)
 * [Hackster.io](https://www.hackster.io/myoctopus1)   
-  
+ 
 ---
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
