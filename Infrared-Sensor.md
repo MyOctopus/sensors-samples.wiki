@@ -13,10 +13,10 @@ This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) 
 We created it to allow our AI / ML to monitor the ambient temperature in the environment and to easily access and store data readouts from the sensors. 
 
 * The chip is mounted on a thin light PCB board.
-* Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
 * It can operate in fast and fastplus (1 kHz to 1 MHz) and high-speed (1 MHz to 2.5 MHz)
 * On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [I2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.  
 - 4 available I2C addresses: **0x40 0x41 0x44 0x45**
+* Alert modes (INT and COMP)
   
 ---  
 ####DIMENSIONS:
@@ -57,6 +57,9 @@ thermopile with the internal cold-junction reference temperature sensor to calcu
 temperature. The TMP007 also provides nonvolatile memory for storing calibration coefficients.
 The TMP007 is designed with portability and power in mind, and can easily be placed in the tightest of
 spaces while using standard surface-mount assembly processes. Low power consumption also makes it well suited for battery-powered applications.
+The Infrared thermopile sensor is specified to operate from –40°C to +125°C. It is possible to measure
+object temperature beyond the device operating range as long as the device itself does not exceed
+the operating temperature range (–40°C to +125°C).
 
 * Alert Modes: Interupt (INT) and Comparator (COMP)
 The INT mode maintains the alert condition until a host controller clears the alert condition by reading the status
