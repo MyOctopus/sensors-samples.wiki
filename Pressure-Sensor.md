@@ -79,7 +79,7 @@ BMP280 can be operated in three power modes
 * forced mode
 
 Pressure and temperature measurement oversampling can be selected
-independently from 0 to 16 times oversampling (see chapter 3.3.1 and 3.3.2):
+independently from 0 to 16 times oversampling:
 * Temperature measurement
 * Ultra low power
 * Low power
