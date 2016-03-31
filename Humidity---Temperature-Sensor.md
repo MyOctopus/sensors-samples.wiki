@@ -28,17 +28,12 @@ We created it to measure and monitor humidity and temperature in the environment
 ####PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO HumTemp Rev 1](http://i.imgur.com/VTNGl2C.png)  
-
-* 1.SDA
-* 2.SCL
+  
+* 1.VDD
+* 2.GND
 * 3.NC
-* 4.GND
-* 5.VDD
-
-
-
-
-
+* 4.SCL
+* 5.SDA
 
 
 
@@ -101,6 +96,19 @@ range.
 * Wearable Devices
 * Mobile Devices  
   
+---   
+####LINKS  
+---  
+   
+If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
+   
+
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
+* [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
+* [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
+* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)  
+* [Hackaday](https://hackaday.io/MyOctopus) 
+
 ---  
   
 ####We want to know what you think of our parts and would LOVE to see what you make with them!   
@@ -108,18 +116,7 @@ range.
 ####Please give us a follow too. Thanks!  
   
 ---  
-####LINKS  
----  
   
-Any questions about purchase contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity).  
-
-* More info on [i2c BUS](http://www.i2c-bus.org/)  
-* [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
-* [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
-* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)  
-* [Hackaday](https://hackaday.io/MyOctopus) 
-  
----
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)  
