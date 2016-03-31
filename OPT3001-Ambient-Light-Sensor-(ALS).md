@@ -66,6 +66,7 @@ Measurements can be made from 0.01 lux up to 83k lux without manually selecting 
 Design the window width and window height to give a ±45° field of view.
 
 
+
 **Interrupt Operation, INT Pin, and Interrupt Reporting Mechanisms**
 
 The device has an interrupt reporting system that allows the processor connected to the I2C bus to go to sleep,
