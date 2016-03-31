@@ -4,7 +4,7 @@
   
 ---
   
-MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW).  
+MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW).  
   
 --- 
 
