@@ -111,7 +111,7 @@ _We would like to know about the projects you come up with - please post on our 
 
 ---  
 ###LINKS  
-Any questions about purchase contact us here on the [Tindie Community](http://discuss.tindie.com/users/myoctopus/activity).  
+#####Any questions about purchase contact us here on the [Tindie Community](http://discuss.tindie.com/users/myoctopus/activity).  
 Please use our [forum]() for detailed help / advice /discussion, or to post your project.  
   
 * [tutorial]()
@@ -121,7 +121,13 @@ Please use our [forum]() for detailed help / advice /discussion, or to post your
 * [Hackaday](https://hackaday.io/MyOctopus)
 * [Hackster.io](https://www.hackster.io/myoctopus1)   
   
----
+---  
+  
+####We want to know what you think of our parts and would LOVE to see what you make with them!   
+#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
+####Please give us a follow too. Thanks!  
+  
+---  
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
