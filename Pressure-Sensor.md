@@ -43,8 +43,8 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 
 | ADR0 |   ADDRESS (7-bit address)  |  Bin HEX |
 | :----------------------: | :----------------------:|:----------------------:|
-| 0 | 1110110 | 0x76 |
-| 1 | 1110111 | 0x77 |
+| 1 | 1110110 | 0x76 |
+| 0 | 1110111 | 0x77 |
 
 1 - soldered, 0 - open
 
