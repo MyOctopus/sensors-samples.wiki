@@ -62,7 +62,9 @@ The OPT3001 is a single-chip lux meter, measuring the intensity of light as visi
 Measurements can be made from 0.01 lux up to 83k lux without manually selecting full-scale ranges by using the built-in, full-scale setting feature. This capability allows light measurement over a 23-bit effective dynamic range.
      
 ![Spectral Responce OPT3001 Rev 1](http://i.imgur.com/xvNxe4r.png) 
+---
 ![Optomechanical Design OPT3001 Rev 1](http://i.imgur.com/MZ2j0iN.png) 
+Design the window width and window height to give a ±45° field of view.
 ---
 #####CHIP Features:  
 
