@@ -72,6 +72,9 @@ above the high limit, the high limit flag is asserted. The high limit flag is th
 temperature goes below the low limit.
 ![COMP Alert Mode MO TMP007 Rev 1](http://i.imgur.com/xPHK2sP.png)  
 
+* Approximately 50% of the energy sensed
+by the TMP007 is within a FOV (θ) = 90°.
+![FOV MO TMP007 Rev 1](http://i.imgur.com/88X5U5q.png)  
 
 ---    
 #####CHIP SPECS:  
