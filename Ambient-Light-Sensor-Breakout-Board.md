@@ -60,9 +60,9 @@ Measurements can be made from 0.01 lux up to 83k lux without manually selecting 
   
 ---   
   
-####We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)
-####Please give us a follow too. Thanks!  
+#####We want to know what you think of our parts and would LOVE to see what you make with them!   
+##### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)
+#####Please give us a follow too. Thanks!  
   
 ---  
 ####LINKS  
