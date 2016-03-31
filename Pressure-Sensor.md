@@ -20,6 +20,7 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 * Temperature resolution 0.01°C
 * Current consumption 2.7μA @ 1 Hz sampling rate
 * Supply: 1.71V - 4.25V
+
 ---
 ####DIMENSIONS:  
 * Octagonal Sensor Board: - Diameter 11mm
@@ -27,10 +28,8 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 * BMP280 Package: 8-pin LGA metal-lid
 * BMP280 Footprint : 2.0 × 2.5 mm², height: 0.95 mm
 
-
-
-
 ---
+
 ####PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO BMP280 Rev 1](http://i.imgur.com/Fmi2Ujw.png)  
