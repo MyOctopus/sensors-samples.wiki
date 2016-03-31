@@ -32,8 +32,10 @@ We created it to measure and monitor humidity and temperature in the environment
 * 1.SDA
 * 2.SCL
 * 3.NC
-* 5.VDD
 * 4.GND
+* 5.VDD
+
+
 
 
 
