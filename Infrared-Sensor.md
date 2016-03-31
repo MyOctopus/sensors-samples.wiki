@@ -20,7 +20,7 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
   
 ---  
 ####DIMENSIONS:
-**Sensor board:** 11mm x 11mm  
+**Octagonal Sensor Board:**  - Diameter 11mm    
 **TMP007:** 1.90 mm × 1.90 mm  
   
 ---
@@ -47,9 +47,14 @@ https://www.dropbox.com/s/e3xyykoa76woect/TMP007.jpg?dl=0
 
 
 #####CHIP DETAILS:  
-This infrared light sensor contains the Texas Instruments [TMP007](http://www.ti.com/product/TMP007/datasheet/detailed_description#SBOS685692) chip, a fully integrated microelectro-mechanical system (MEMS) sensor that measures the  detects the temperature of a remote object by its infrared (IR) emission.  
-
-The Infrared thermopile sensor is specified to operate from –40°C to +125°C. It is possible to measure object temperature beyond the device operating range as long as the device itself does not exceed the operating temperature range (–40°C to +125°C).
+The TMP007 is a fully-integrated microelectro-mechanical system (MEMS) thermopile sensor that
+measures the temperature of an object without direct contact. The thermopile absorbs passive infrared
+energy from an object at wavelengths between 4 um to 16 um within the end-user defined field of view.
+The internal math engine combines the corresponding change in voltage across the
+thermopile with the internal cold-junction reference temperature sensor to calculate the target object
+temperature. The TMP007 also provides nonvolatile memory for storing calibration coefficients.
+The TMP007 is designed with portability and power in mind, and can easily be placed in the tightest of
+spaces while using standard surface-mount assembly processes. Low power consumption also makes it well suited for battery-powered applications.
 
 ---    
 #####CHIP SPECS:  
