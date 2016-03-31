@@ -20,7 +20,8 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
   
 ---  
 ####DIMENSIONS:
-**Octagonal Sensor Board:**  - Diameter 11mm    
+**Octagonal Sensor Board:**  - Diameter 11mm  
+**Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm    
 **TMP007:** 1.90 mm × 1.90 mm  
   
 ---
@@ -56,6 +57,17 @@ thermopile with the internal cold-junction reference temperature sensor to calcu
 temperature. The TMP007 also provides nonvolatile memory for storing calibration coefficients.
 The TMP007 is designed with portability and power in mind, and can easily be placed in the tightest of
 spaces while using standard surface-mount assembly processes. Low power consumption also makes it well suited for battery-powered applications.
+
+* Alert Modes: Interupt (INT) and Comparator (COMP)
+The INT mode maintains the alert condition until a host controller clears the alert condition by reading the status
+register. This mode is useful when an external microcontroller is actively monitoring TMP007 as part of a thermal
+management system.
+![INT Alert Mode MO TMP007 Rev 1](http://i.imgur.com/xBTZ2m7.png)  
+In COMP mode, the limits are used to form an upper limit threshold detector. If the calculated temperature is
+above the high limit, the high limit flag is asserted. The high limit flag is then deasserted only after the
+temperature goes below the low limit.
+![COMP Alert Mode MO TMP007 Rev 1](http://i.imgur.com/xPHK2sP.png)  
+
 
 ---    
 #####CHIP SPECS:  
