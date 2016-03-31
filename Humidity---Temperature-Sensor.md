@@ -60,11 +60,11 @@ range.
 
 ####PINOUT:
 
-1.VDD
-2.GND
-3.NC
-4.SCL
-5.SDA
+* 1.VDD
+* 2.GND
+* 3.NC
+* 4.SCL
+* 5.SDA
 
 ####EXAMPLES  
 * measure and monitor LINK
