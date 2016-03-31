@@ -45,8 +45,9 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 1 - soldered, 0 - open
 
 
-
+---
 #####CHIP DETAILS:  
+
 The TMP007 is a fully-integrated microelectro-mechanical system (MEMS) thermopile sensor that
 measures the temperature of an object without direct contact. The thermopile absorbs passive infrared
 energy from an object at wavelengths between 4 um to 16 um within the end-user defined field of view.
@@ -80,8 +81,15 @@ spaces while using standard surface-mount assembly processes. Low power consumpt
   
 ---
 ####EXAMPLES  
-* measure and monitor 
-* something else
+
+* Noncontact Temperature Sensing
+– Case Temperature
+– Laser Printers
+– Power Relays
+– Health and Beauty
+– HVAC Comfort Optimization
+* Gas Concentration
+* Flame Detection
   
 _We would like to know about the projects you come up with - please post on our forum pages_   
 
