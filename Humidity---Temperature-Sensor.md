@@ -4,7 +4,7 @@
 
 
 ---
-MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor humidity and temperature in the environment.  
+MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor humidity and temperature in the environment.  
   
 ---
 #####WHY BUY THIS BOARD?
@@ -12,15 +12,29 @@ This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) 
 We created it to measure and monitor humidity and temperature in the environment. (see examples below for more ideas).  
   
 * The chip is mounted on a thin light PCB board.
-* Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
-* It can operate in high-speed.
+* It can operate in full speed I2C 400kHz
 * This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming. 
 * Available I2C addresses: **0x40 0x41 0x42 0x43**  
+* Supply Voltage 3 V to 5 V
+
   
 ---  
 #####CHIP DETAILS:
-This sensor board uses the uses the HDC1000 CHIP from Texas Instruments.  .  
-The chip does .  
+
+The HDC1000 is a digital humidity sensor with
+integrated temperature sensor that provides excellent
+measurement accuracy at very low power. The
+device measures humidity based on a novel
+capacitive sensor. The humidity and temperature
+sensors are factory calibrated. The innovative
+WLCSP (Wafer Level Chip Scale Package) simplifies
+board design with the use of an ultra-compact
+package. The sensing element of the HDC1000 is
+placed on the bottom part of the device, which makes
+the HDC1000 more robust against dirt, dust, and
+other environmental contaminants. The HDC1000 is
+functional within the full -40°C to +125°C temperature
+range. 
    
 ---
 #####CHIP SPECS:  
@@ -41,7 +55,7 @@ The chip does .
   
 **Humidity Chip:** HDC1000  - 2.04 mm x 1.59 mm  
 **Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm  
-**Octagonal Sensor Board:**  - 11mm    
+**Octagonal Sensor Board:**  - Diameter 11mm    
 
 ---
 ####EXAMPLES  
@@ -66,4 +80,3 @@ Please use our [forum]() for detailed help / advice /discussion, or to post your
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
 ---
-
