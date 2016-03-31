@@ -66,6 +66,11 @@ other environmental contaminants. The HDC1000 is
 functional within the full -40°C to +125°C temperature
 range. 
    
+**Application Curve**
+The data showed below have been acquired with the HDC1000EVM. The environment conditions have been
+evaluated in a humidity chamber.
+![Application Curve MO HumTemp Rev 1](http://i.imgur.com/IcEb63w.png)  
+  
 ---
 #####CHIP SPECS:  
 
