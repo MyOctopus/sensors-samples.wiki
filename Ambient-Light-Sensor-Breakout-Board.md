@@ -21,8 +21,32 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 ---  
 ####DIMENSIONS:  
 
-  **Sensor Board:** 11mm x 11mm  
+  **Octagonal Sensor Board:**  - Diameter 11mm  
+  **Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm   
   **OPT3001 Lux Meter:** Small-Form Factor: 2.0 mm × 2.0 mm × 0.65 mm
+
+---
+
+####PINOUT AND ADDRESSES:   
+
+![Pinout Diag MO OPT3001 Rev 1](http://i.imgur.com/R0fNPe3.jpg)  
+an example shows that 0x47 addr is selected
+
+* 1.SDA
+* 2.SCL
+* 3.INT
+* 4.GND
+* 5.VDD
+
+
+| ADDR(X) |  ADDRESS (7-bit address)  |  Bin HEX |
+| :----------------------: | :----------------------:|:----------------------:| 
+| 3 | 1000100 | 0x44 |
+| 2 | 1000101 | 0x45 |
+| 1 | 1000110 | 0x46 |
+| 0 | 1000111 | 0x47 |  
+
+The state of the ADDR pin is sampled on every bus communication and must be driven or connected to the desired level before any activity on the interface occurs. Only one ADDR point must be soldered before initiate I2C.  
 
 ---
 ####**CHIP DETAILS:**  
