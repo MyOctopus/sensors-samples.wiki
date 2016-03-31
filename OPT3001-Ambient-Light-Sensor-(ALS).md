@@ -50,7 +50,7 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 | 1 | 1000110 | 0x46 |
 | 0 | 1000111 | 0x47 |  
 
-The state of the ADDR point is sampled on every bus communication and must be driven or connected to the desired level before any activity on the interface occurs. Only one ADR point must be soldered before initiate I2C.  
+The state of the ADDR point is sampled on every bus communication and must be driven or connected to the desired level before any activity on the interface occurs. Only one ADR point must be soldered before initiating I2C.  
 
 ---
 ####**CHIP DETAILS:**  
@@ -116,27 +116,29 @@ The INT pin has an open-drain output, which requires the use of a pull-up resist
 * Cameras
 * Lights can be configured to go off when the ambient light in a room goes above a certain lux threshold, thus saving you money on energy bills.
   
----   
-  
-#####We want to know what you think of our parts and would LOVE to see what you make with them!   
-##### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)
-#####Please give us a follow too. Thanks!  
   
 ---  
 ####LINKS  
 ---  
   
-Any questions about purchase contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity).  
-
-* More info on [i2c BUS](http://www.i2c-bus.org/)  
-* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf) 
-* [datasheet OPT3001](http://www.ti.com/lit/ds/symlink/opt3001.pdf)  
-* [datasheet SBEA002](http://www.ti.com/lit/an/sbea002/sbea002.pdf)  
+####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
+  
+* [datasheet]()  
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackaday](https://hackaday.io/MyOctopus)
-* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-ambient-light-sensor-opt3001)   
+* [Hackster.io](https://www.hackster.io/myoctopus1)  
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
+* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
+* Tutorials coming soon - STAY TUNED!  
   
 ---
+---  
+  
+####We want to know what you think of our parts and would LOVE to see what you make with them!   
+#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
+####Please give us a follow too. Thanks!  
+  
+---  
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
