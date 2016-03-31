@@ -67,7 +67,7 @@ range.
    
 **Application Curve**
 
-The data showed below have been acquired with the HDC1000EVM. The environment conditions have been
+The data shown below has been acquired with the HDC1000EVM. The environmental conditions have been
 evaluated in a humidity chamber.
 ![Application Curve MO HumTemp Rev 1](http://i.imgur.com/IcEb63w.png)  
   
@@ -106,19 +106,21 @@ evaluated in a humidity chamber.
 ####LINKS  
 ---  
    
-If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
+#####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
    
 
-* More info on [i2c BUS](http://www.i2c-bus.org/)  
 * [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)  
-* [Hackaday](https://hackaday.io/MyOctopus) 
+* [Hackaday](https://hackaday.io/MyOctopus)  
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
+* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
+
 
 ---  
   
 ####We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### _Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)_  
+#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
 ####Please give us a follow too. Thanks!  
   
 ---  
