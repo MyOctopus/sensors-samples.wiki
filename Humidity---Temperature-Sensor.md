@@ -37,7 +37,7 @@ We created it to measure and monitor humidity and temperature in the environment
 
 
 
-| ADR1  | ADR0  |  ADDRESS  |  (7-bit address)  |
+| ADR1  | ADR0  |  ADDRESS (7-bit address)  |  Bin HEX |
 | :----------------------: | :----------------------:|:----------------------:| :----------------------: |
 | 0 | 0 | 1000000 | 0x40 |
 | 0 | 1 | 1000001 | 0x41 |
