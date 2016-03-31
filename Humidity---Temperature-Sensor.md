@@ -7,7 +7,9 @@
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor humidity and temperature in the environment.  
   
 ---
-#####WHY BUY THIS BOARD?
+####WHY BUY THIS BOARD?  
+---  
+  
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it to measure and monitor humidity and temperature in the environment. (see examples below for more ideas).  
   
@@ -25,8 +27,32 @@ We created it to measure and monitor humidity and temperature in the environment
 **Octagonal Sensor Board:**  - Diameter 11mm    
 
 ---  
-#####CHIP DETAILS:
+####PINOUT AND ADDRESSES:   
 
+![Pinout Diag MO HumTemp Rev 1](http://i.imgur.com/VTNGl2C.png)  
+  
+* 1.VDD
+* 2.GND
+* 3.NC
+* 4.SCL
+* 5.SDA
+
+
+
+| ADR1  | ADR0  |  ADDRESS  |  (7-bit address)  |
+| :----------------------: | :----------------------:|:----------------------:| :----------------------: |
+| 0 | 0 | 1000000 | 0x40 |
+| 0 | 1 | 1000001 | 0x41 |
+| 1 | 0 | 1000010 | 0x42 |
+| 1 | 1 | 1000011 | 0x43 |  
+
+1 - soldered, 0 - open
+  
+---  
+    
+#####CHIP DETAILS:  
+---  
+  
 The HDC1000 is a digital humidity sensor with
 integrated temperature sensor that provides excellent
 measurement accuracy at very low power. The
@@ -58,28 +84,11 @@ range.
   
 ---    
 
-####PINOUT AND ADDRESS 
-
-https://www.dropbox.com/s/7iwyejvc2ya7ija/hdc1000.jpg?dl=0
-
-* 1.VDD
-* 2.GND
-* 3.NC
-* 4.SCL
-* 5.SDA
-
-
- ADR1 ADR0 ADDRESS (7-bit address)
- 0     0   1000000 0x40
- 0     1   1000001 0x41
- 1     0   1000010 0x42
- 1     1   1000011 0x43
-
-1 - soldered, 0 - open
-
-
-####EXAMPLES  
-
+  
+####EXAMPLES:  
+  
+---  
+  
 * HVAC
 * Smart Thermostats and Room Monitors
 * White Goods
@@ -87,17 +96,19 @@ https://www.dropbox.com/s/7iwyejvc2ya7ija/hdc1000.jpg?dl=0
 * Handheld Meters
 * Automotive Windshield Defog
 * Wearable Devices
-* Mobile Devices
+* Mobile Devices  
   
-__We want to see what you make with our parts!  Post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1) and please give us a follow too. Thanks!_    
-
 ---  
-
-####LINKS
+  
+######_We want to know what you think of our parts and would LOVE to see what you make with them!  Post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1) and please give us a follow too. Thanks!_   
+  
+---  
+####LINKS  
+---  
+  
 Any questions about purchase contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity).  
 
-
-* [tutorial]()
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
 * [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)  
@@ -106,5 +117,4 @@ Any questions about purchase contact on the Tindie Community [Forum](http://disc
 ---
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
-![](http://i.imgur.com/OnNBt0M.png)
----
+![](http://i.imgur.com/OnNBt0M.png)  
