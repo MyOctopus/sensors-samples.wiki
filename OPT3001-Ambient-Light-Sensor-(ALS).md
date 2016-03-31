@@ -56,14 +56,33 @@ The state of the ADDR point is sampled on every bus communication and must be dr
 ####**CHIP DETAILS:**  
 
 This sensor board uses the chip [OPT3001](http://www.ti.com/product/opt3001/technicaldocuments?HQS=TI-null-null-octopart-df-pf-null-wwe) from Texas Instruments. The OPT3001 is a sensor that measures the intensity of visible light. The spectral response of the sensor tightly matches the photopic response of the human eye and includes significant infrared rejection.
+![Spectral Responce OPT3001 Rev 1](http://i.imgur.com/xvNxe4r.png) 
 
 The OPT3001 is a single-chip lux meter, measuring the intensity of light as visible by the human eye. The precision spectral response and strong IR rejection of the device enables the OPT3001 to accurately meter the intensity of light as seen by the human eye regardless of light source. The OPT3001 is designed for systems that create light-based experiences for humans, and an ideal preferred replacement for photodiodes, photoresistors, or other ambient light sensors with less human eye matching and IR rejection.
 
 Measurements can be made from 0.01 lux up to 83k lux without manually selecting full-scale ranges by using the built-in, full-scale setting feature. This capability allows light measurement over a 23-bit effective dynamic range.
      
-![Spectral Responce OPT3001 Rev 1](http://i.imgur.com/xvNxe4r.png) 
+
 ![Optomechanical Design OPT3001 Rev 1](http://i.imgur.com/MZ2j0iN.png) 
 Design the window width and window height to give a ±45° field of view.
+
+* Interrupt Operation, INT Pin, and Interrupt Reporting Mechanisms
+The device has an interrupt reporting system that allows the processor connected to the I2C bus to go to sleep,
+or otherwise ignore the device results, until a user-defined event occurs that requires possible action.
+Alternatively, this same mechanism can also be used with any system that can take advantage of a single digital
+signal that indicates whether the light is above or below levels of interest.
+
+The interrupt event conditions are controlled by the high-limit and low-limit registers, as well as the configuration
+register latch and fault count fields. The results of comparing the result register with the high-limit register and
+low-limit register are referred to as fault events. The fault count register dictates how many consecutive sameresult
+fault events are required to trigger an interrupt event and subsequently change the state of the interrupt
+reporting mechanisms, which are the INT pin, the flag high field, and the flag low field. The latch field allows a
+choice between a **latched window-style** comparison and a **transparent hysteresis-style** comparison.
+
+The INT pin has an open-drain output, which requires the use of a pull-up resistor.
+
+
+
 
 ---
 #####CHIP Features:  
