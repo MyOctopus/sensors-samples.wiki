@@ -17,6 +17,7 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 * On this sensor board, the TMP007 has 4 addresses open, so it can connect directly on one to the [I2C BUS](https://learn.sparkfun.com/tutorials/i2c), allowing easy data streaming.  
 - 4 available I2C addresses: **0x40 0x41 0x44 0x45**
 * Alert modes (INT and COMP)
+* Supply: 2.5 V to 5.5 V
   
 ---  
 ####DIMENSIONS:
