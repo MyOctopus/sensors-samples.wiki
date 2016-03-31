@@ -111,9 +111,10 @@ _We would like to know about the projects you come up with - please post on our 
 
 ---  
 ###LINKS  
-#####Any questions about purchase contact us here on the [Tindie Community](http://discuss.tindie.com/users/myoctopus/activity).  
-Please use our [forum]() for detailed help / advice /discussion, or to post your project.  
+---  
   
+#####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
+   
 * [tutorial]()
 * [datasheet sbou143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
