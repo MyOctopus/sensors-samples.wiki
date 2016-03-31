@@ -106,7 +106,7 @@ evaluated in a humidity chamber.
 ####LINKS  
 ---  
    
-#####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
+####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
    
 
 * [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
@@ -115,8 +115,8 @@ evaluated in a humidity chamber.
 * [Hackaday](https://hackaday.io/MyOctopus)  
 * More info on [i2c BUS](http://www.i2c-bus.org/)  
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
-
-
+* Tutorials coming soon - STAY TUNED!  
+  
 ---  
   
 ####We want to know what you think of our parts and would LOVE to see what you make with them!   
