@@ -77,13 +77,13 @@ Measurements can be made from 0.01 lux up to 83k lux without manually selecting 
   
 ---
 ####EXAMPLES  
-• Display Backlight Controls
-• Lighting Control Systems
-• Tablet and Notebook Computers
-• Thermostats and Home Automation Appliances
-• Point-of-Sale Terminals
-• Outdoor Traffic and Street Lights
-• Cameras
+* Display Backlight Controls
+* Lighting Control Systems
+* Tablet and Notebook Computers
+* Thermostats and Home Automation Appliances
+* Point-of-Sale Terminals
+* Outdoor Traffic and Street Lights
+* Cameras
 * Lights can be configured to go off when the ambient light in a room goes above a certain lux threshold, thus saving you money on energy bills.
   
 ---   
