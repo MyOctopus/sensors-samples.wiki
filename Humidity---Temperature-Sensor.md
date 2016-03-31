@@ -15,7 +15,7 @@ We created it to measure and monitor humidity and temperature in the environment
 * It can operate in full speed I2C 400kHz
 * This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming. 
 * Available I2C addresses: **0x40 0x41 0x42 0x43**  
-* Supply Voltage 3 V to 5 V
+* Supply Voltage 3 V to 5 V__
 
   
 ---  
@@ -62,18 +62,19 @@ range.
 * measure and monitor LINK
 * something else
   
-_We would like to know about the projects you come up with - please post on our forum pages LINK_   
+__We want to see what you make with our parts!  Post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1) and please give us a follow too. Thanks!_    
 
 ---  
 
 ####LINKS
-Any questions about purchase contact us here on the [Tindie Community](http://discuss.tindie.com/users/myoctopus/activity).  
-Please use our [forum]() for detailed help / advice /discussion, or to post your project.  
+Any questions about purchase contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity).  
+
 
 * [tutorial]()
 * [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
-* [CODE LIBRARIES python-libmra](https://github.com/MyOctopus/sensors-samples) 
-* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)   
+* [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
+* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)  
+* [Hackaday](https://hackaday.io/MyOctopus) 
   
 ---
 
