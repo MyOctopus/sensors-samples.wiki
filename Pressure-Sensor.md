@@ -12,15 +12,36 @@ This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) 
 We created it to allow our AI / ML to monitor the pressure in the environment and to easily access and store data readouts from the sensors.
 
 * The chip is mounted on a thin light PCB board.
-* Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
-* It can operate in high-speed.
-* This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming.  
+* It can operate in the I²C Standard, Fast and High Speed modes (up to 3.4 MHz)
+* 2 available I2C addresses: 0x76 0x77
+* Temperature range -40 … +85 °C
+* Pressure range 300 … 1100 hPa
+* Pressure resolution 0.16 Pa
+* Temperature resolution 0.01°C
   
 ---  
 #####CHIP DETAILS:
-This sensor board uses the chip   .  
-The chip does .  
-   
+The BMP280 is an absolute barometric pressure sensor especially designed for mobile
+applications. The sensor module is housed in an extremely compact 8-pin metal-lid LGA
+package with a footprint of only 2.0 × 2.5 mm2 and 0.95 mm package height. Its small
+dimensions and its low power consumption of 2.7 μA @1Hz allow the implementation in battery
+driven devices such as mobile phones, GPS modules or watches.
+
+The emerging applications of in-door navigation, health care as well as GPS refinement require
+a high relative accuracy and a low TCO at the same time. BMP280 is perfectly
+suitable for applications like floor detection since both sensors feature excellent relative
+accuracy is ±0.12 hPa, which is equivalent to ±1 m difference in altitude. The very low offset
+temperature coefficient (TCO) of 1.5 Pa/K translates to a temperature drift of only 12.6 cm/K.
+
+**Measurement flow**
+
+The BMP280 measurement period consists of a temperature and pressure measurement with
+selectable oversampling. After the measurement period, the data are passed through an
+optional IIR filter, which removes short-term fluctuations in pressure (e.g. caused by slamming a
+door). The flow is depicted in the diagram below. 
+
+![measurement cycle MO BMP280 Rev 1](http://i.imgur.com/5bCtnrk.png)  
+
 ---
 #####CHIP SPECS:  
   
