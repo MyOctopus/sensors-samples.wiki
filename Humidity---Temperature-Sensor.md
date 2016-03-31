@@ -88,6 +88,7 @@ range.
 ---  
   
 * HVAC
+* Drone senses 
 * Smart Thermostats and Room Monitors
 * White Goods
 * Printers
