@@ -88,12 +88,14 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 * Maximum High Level Output Current	-50mA
 * Maximum Low Level Output Current	50mA
 
-----  
+---  
   
 ####LINKS  
 --  
   
-####If you have any questions about your purchase please contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the contact box.  
+>####If you have any questions about your purchase:  
+> * Please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity)  
+> * Or use the handy Tindie contact box.  
 
 * [datasheet TXS0108e](http://www.ti.com/lit/ds/symlink/txs0108e.pdf)  
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
@@ -104,10 +106,12 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 * Tutorials coming soon - STAY TUNED!  
   
 ---
----  
+
   
 ####We want to know what you think of our parts and would LOVE to see what you make with them!   
 #### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
 ####Please give us a follow too. Thanks!  
   
 ---  
+###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
+![](http://i.imgur.com/OnNBt0M.png) 
