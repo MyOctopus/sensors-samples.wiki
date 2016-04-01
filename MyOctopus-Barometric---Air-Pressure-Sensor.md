@@ -3,13 +3,16 @@
 ##MyOctopus Open-Source Components
 
 
----
-MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses :). This sensor board can measure pressure 300 … 1100 hPa.
+---  
+
+MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board can measure pressure 300 … 1100 hPa.
   
 ---
-#####WHY BUY THIS BOARD?
+####WHY BUY THIS BOARD?  
+---  
+ 
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
-We created it to allow our AI / ML to monitor the pressure in the environment and to easily access and store data readouts from the sensors.
+We created it to allow our AI / ML to monitor the air pressure in the environment and to easily access and store data readouts from the sensors.
 
 * The chip is mounted on a thin light PCB board.
 * It can operate in the I²C Standard, Fast and High Speed modes (up to 3.4 MHz)
@@ -21,8 +24,11 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 * Current consumption 2.7μA @ 1 Hz sampling rate
 * Supply: 1.71V - 4.25V
 
+   
 ---
-####DIMENSIONS:  
+#####DIMENSIONS:  
+---  
+  
 * Octagonal Sensor Board: - Diameter 11mm
 * Resistors / Capacitors: "0201" - 0.6 mm × 0.3 mm
 * BMP280 Package: 8-pin LGA metal-lid
@@ -31,6 +37,8 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 ---
 
 ####PINOUT AND ADDRESSES:   
+---  
+  
 
 ![Pinout Diag MO BMP280 Rev 1](http://i.imgur.com/Fmi2Ujw.png)  
 
@@ -50,7 +58,9 @@ We created it to allow our AI / ML to monitor the pressure in the environment an
 
 ---
  
-#####CHIP DETAILS:
+#####CHIP DETAILS:  
+---  
+  
 The BMP280 is an absolute barometric pressure sensor especially designed for mobile
 applications. The sensor module is housed in an extremely compact 8-pin metal-lid LGA
 package with a footprint of only 2.0 × 2.5 mm2 and 0.95 mm package height. Its small
@@ -91,7 +101,8 @@ independently from 0 to 16 times oversampling:
 In order to simplify the device usage and reduce the high number of possible combinations of
 power modes, oversampling rates and filter settings, Bosch Sensortec provides a proven set of
 recommendations for common use-cases in smart-phones, mobile weather stations or flying
-toys:
+toys:  
+  
 * Handheld device low-power (e.g. smart phones running Android)
 * Handheld device dynamic (e.g. smart phones running Android)
 * Weather monitoring (setting with lowest power consumption)
@@ -119,6 +130,8 @@ toys:
 ---
 
 ####EXAMPLES  
+---  
+  
 * Drone senses 
 * Enhancement of GPS navigation (e.g. time-to-first-fix improvement, dead-reckoning, slope detection)
 * Indoor navigation (floor detection, elevator detection)
@@ -127,21 +140,27 @@ toys:
 * Health care applications (e.g. spirometry)
 * Vertical velocity indication (e.g. rise/sink speed)
   
-We would like to know about the projects you come up with - please post on our forum pages  
-
 ---  
-
-####LINKS
-Any questions about purchase contact us here on the [Tindie Community](http://discuss.tindie.com/users/myoctopus/activity).  
-Please use our [forum]() for detailed help / advice /discussion, or to post your project.  
-
-* [tutorial]()
-* [datasheet BMP280](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf) 
-* [CODE LIBRARIES python-libmra](https://github.com/MyOctopus/sensors-samples) 
+####LINKS  
+---  
+  
+####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
+  
+* [datasheet](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
+* [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackaday](https://hackaday.io/MyOctopus)
-* [Hackster.io](https://www.hackster.io/myoctopus1)   
- 
----
+* [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-pressure-sensor-bmp280)  
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
+* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
+* Tutorials coming soon - STAY TUNED!  
+  
+---  
+  
+####We want to know what you think of our parts and would LOVE to see what you make with them!   
+#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
+####Please give us a follow too. Thanks!  
+  
+---  
 
 ###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
