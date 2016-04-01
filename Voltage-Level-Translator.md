@@ -12,6 +12,8 @@ MyOctopus Voltage Translator transform data signal between two different Voltage
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it for voltage translation, auto detection of signal type while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals/pins. Has 5 integrated sockets for one BUS. If You are connecting sensors INTERUPT/ALERT/IO pin can be used to communicate with your system.  
 
+---
+
 #####FEATURES:
 * No Direction-Control Signal Needed
 * Maximum Data Rates
