@@ -96,6 +96,7 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 >####If you have any questions about your purchase:  
 > * Please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity)  
 > * Or use the handy Tindie contact box.  
+  
 ---
 
 * [datasheet TXS0108e](http://www.ti.com/lit/ds/symlink/txs0108e.pdf)  
