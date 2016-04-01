@@ -48,12 +48,26 @@ JESD 78, Class II
 
 ####**CHIP DETAILS:** 
 
-This sensor board uses the chip [TXS0108e](http://www.ti.com/product/TXS0108E/datasheet/abstract#SCES1289655) from Texas Instruments. This 8-bit non-inverting translator uses two separate configurable power-supply rails. The A port tracks the VCCA pin supply voltage. The VCCA pin accepts any supply voltage between 1.2 V and 3.6 V. The B port tracks the VCCB pin supply voltage. The VCCB pin accepts any supply voltage between 1.65 V and 5.5 V. Two input supply pins allows for low Voltage bidirectional translation between any of the 1.2 V, 1.8 V, 2.5 V, 3.3 V, and 5 V voltage nodes.
-
-When the output-enable (OE) input is low, all outputs are placed in the high-impedance (Hi-Z) state.
-
-To ensure the Hi-Z state during power-up or power-down periods, tie OE to GND through a pull-down resistor. The minimum value of the resistor is determined by the current-sourcing capability of the driver.  
+The TXS0108E device is a directionless voltage-level translator specifically designed for translating logic voltage
+levels. The A-port accepts I/O voltages ranging from 1.2 V to 3.6 V. The B-port accepts I/O voltages from 1.65 V
+to 5.5 V. The device uses pass gate architecture with edge rate accelerators (one shots) to improve the overall
+data rate. The pull-up resistors, commonly used in open-drain applications, have been conveniently integrated so
+that an **external resistor is not needed**. While this device is designed for open-drain applications, the device can also translate push-pull CMOS logic outputs.
   
+**Enable and Disable**
+The TXS0108E has an OE pin input that is used to disable the device by setting the OE pin low, which places all
+I/Os in the Hi-Z state. The disable time indicates the delay between the time when the OE pin goes low and
+when the outputs actually get disabled (Hi-Z). The enable time indicates the amount of time the design must
+allow for the one-shot circuitry to become operational after the OE pin goes high.
+
+**Pull-up or Pull-down Resistors on I/O Lines**
+The TXS0108E has the **smart pull-up resistors** dynamically change value based on whether a low or a high is
+being passed through the I/O line. Each A-port I/O has a pull-up resistor (RPUA) to VCCA and each B-port I/O has
+a pull-up resistor (RPUB) to VCCB. RPUA and RPUB have a value of 40 kΩ when the output is driving low. RPUA and
+RPUB have a value of 4 kΩ when the output is driving high. RPUA and RPUB are disabled when OE = Low. This
+feature provides lower static power consumption (when the I/Os are passing a low), and supports lower VOL
+values for the same size pass-gate transistor, and helps improve simultaneous switching performance.
+
 ---  
   
 #####CHIP SPECS:  
