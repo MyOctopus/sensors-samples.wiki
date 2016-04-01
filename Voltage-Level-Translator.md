@@ -54,13 +54,17 @@ to 5.5 V. The device uses pass gate architecture with edge rate accelerators (on
 data rate. The pull-up resistors, commonly used in open-drain applications, have been conveniently integrated so
 that an **external resistor is not needed**. While this device is designed for open-drain applications, the device can also translate push-pull CMOS logic outputs.
   
+![Voltage Level Translator Rev 1](http://i.imgur.com/XE4sUtN.png)  
+
 **Enable and Disable**
+
 The TXS0108E has an OE pin input that is used to disable the device by setting the OE pin low, which places all
 I/Os in the Hi-Z state. The disable time indicates the delay between the time when the OE pin goes low and
 when the outputs actually get disabled (Hi-Z). The enable time indicates the amount of time the design must
 allow for the one-shot circuitry to become operational after the OE pin goes high.
 
 **Pull-up or Pull-down Resistors on I/O Lines**
+
 The TXS0108E has the **smart pull-up resistors** dynamically change value based on whether a low or a high is
 being passed through the I/O line. Each A-port I/O has a pull-up resistor (RPUA) to VCCA and each B-port I/O has
 a pull-up resistor (RPUB) to VCCB. RPUA and RPUB have a value of 40 kΩ when the output is driving low. RPUA and
@@ -74,38 +78,14 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
   
 [datasheet TXS0108e](http://www.ti.com/lit/ds/symlink/txs0108e.pdf)  
   
-- Maximum Operating Supply Voltage	3.6 V, 5.5 V
-- Minimum Operating Supply Voltage	1.2 V, 1.65 V
-- Maximum Operating Temperature	+85 °C
-- Minimum Operating Temperature	-40 °C
-- Maximum High Level Output Current	-50mA
-- Maximum Low Level Output Current	50mA
-- Output Type	**Open Drain ** 
-  
-----  
-  
-##### PORTS:
+* Input voltage range 1.4 V to 3.6 V
+* Output voltage range 1.65 V to 5.5 V
+* Maximum Operating Temperature	+85 °C
+* Minimum Operating Temperature	-40 °C
+* Maximum High Level Output Current	-50mA
+* Maximum Low Level Output Current	50mA
 
-- 1.2 V to 3.6 V on A Port and 
--     1.65 V to 5.5 V on B
--     Port (VCCA ≤ VCCB)  
-- **ESD Protection Exceeds JESD 22 (A Port)**
-- 2000 V Human Body Model (A114-B)
-- -   150 V Machine Model (A115-A)
-- -   1000 V Charged-Device Model (C101)
-- **IEC 61000-4-2 ESD (B Port)**
-- -     ±8 kV Contact Discharge
-- -     ±6 kV Air-Gap Discharge 
-  
----
-#####**OTHER SPECS:**  
-  
-- Maximum Propagation Delay Time @ Maximum CL	312 ns@ 1.8 V
-- Pin Count  20  
-- Latch-Up Performance Exceeds 100 mA Per JESD 78, Class II
-  
----  
-  ---  
+----  
   
 ####LINKS  
 --  
