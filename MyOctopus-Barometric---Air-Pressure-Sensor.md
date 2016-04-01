@@ -61,7 +61,7 @@ We created it to allow our AI / ML to monitor the air pressure in the environmen
 #####CHIP DETAILS:  
 ---  
   
-The BMP280 is an absolute barometric pressure sensor especially designed for mobile
+The BMP280 from Adafruit is an absolute barometric pressure sensor especially designed for mobile
 applications. The sensor module is housed in an extremely compact 8-pin metal-lid LGA
 package with a footprint of only 2.0 × 2.5 mm2 and 0.95 mm package height. Its small
 dimensions and its low power consumption of 2.7 μA @1Hz allow the implementation in battery
@@ -125,7 +125,7 @@ toys:
 * Temperature range -40 … +85 °C
 * Supply: 1.71V - 4.25V
 
-[datasheet](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
+[datasheet BMP280](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
 
 ---
 
@@ -146,7 +146,7 @@ toys:
   
 ####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
   
-* [datasheet](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
+* [datasheet BMP280](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackaday](https://hackaday.io/MyOctopus)
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-pressure-sensor-bmp280)  
