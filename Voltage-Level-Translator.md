@@ -3,23 +3,37 @@
 ---
 ####**DESCRIPTION**   
 ---  
-  
-MyOctopus sensor boards are easy connect via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which you can connect to a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses and extra abilities.  
-This board is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)**
-  
+  8-Bit Bi-directional, Level-Shifting, Voltage Translator
+for Open-Drain and Push-Pull Applications
+
+
+MyOctopus Voltage Translator transform data signal between two different Voltage levels. Helps to automatically integrates hardware for data streaming. On one side you can connect micro-controller board (Arduino, Edison, Beaglebone, Pi etc) on the other side: sensors, another shiffters, uCs, breakout boards, switches. This board is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)**
+
 ---  
   
 ####**WHY BUY THIS BOARD?**  
----  
-  
+
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
-We created it to address our analog to digital and voltage translation needs while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform.  
+We created it for voltage translation, auto detection of signal type while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals/pins. Has 5 integrated sockets for one BUS. If You are connecting sensors INTERUPT/ALERT/IO pin can be used to communicate with your system.  
 
 #####FEATURES:
-* The chip is mounted on a thin light PCB board.  
-* Interrupt to allow it wake up uC or a micro-controller board from sleeping mode.
-* It can operate in high-speed.
-* This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming.  
+* No Direction-Control Signal Needed
+* Maximum Data Rates
+– 110 Mbps (Push Pull)
+– 1.2 Mbps (Open Drain)
+* 1.2 V to 3.6 V on A Port and 1.65 V to 5.5 V on B
+Port (VCCA ≤ VCCB)
+*No Power-Supply Sequencing Required – Either
+VCCA or VCCB Can Be Ramped First
+* Latch-Up Performance Exceeds 100 mA Per
+JESD 78, Class II
+* ESD Protection Exceeds JESD 22 (A Port)
+– 2000 V Human Body Model (A114-B)
+– 150 V Machine Model (A115-A)
+– 1000 V Charged-Device Model (C101)
+* IEC 61000-4-2 ESD (B Port)
+– ±8 kV Contact Discharge
+– ±6 kV Air-Gap Discharge
   
 #####DIMENSIONS:  
   
