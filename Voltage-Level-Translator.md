@@ -10,18 +10,16 @@ MyOctopus Voltage Translator transform data signal between two different Voltage
 ####**WHY BUY THIS BOARD?**  
 
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
-We created it for voltage translation, auto detection of signal type while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals/pins. Has 5 integrated sockets for one BUS. If You are connecting sensors INTERUPT/ALERT/IO pin can be used to communicate with your system.  
+We created it for voltage translation, auto detection of signal type while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals. Has 5 integrated sockets for one BUS. If You are connecting sensors INTERUPT/ALERT/IO pin can be used to communicate with your system.  
 
 ---
 
 #####FEATURES:
+
 * No Direction-Control Signal Needed
-* Maximum Data Rates
-– 110 Mbps (Push Pull)
-– 1.2 Mbps (Open Drain)
-* 1.2 V to 3.6 V on A Port and 1.65 V to 5.5 V on B
-Port (VCCA ≤ VCCB)
-*No Power-Supply Sequencing Required – Either
+* Maximum Data Rates [110 Mbps (Push Pull), 1.2 Mbps (Open Drain)]
+* 1.2 V to 3.6 V on A Port and 1.65 V to 5.5 V on B Port (VCCA ≤ VCCB)
+* No Power-Supply Sequencing Required – Either
 VCCA or VCCB Can Be Ramped First
 * Latch-Up Performance Exceeds 100 mA Per
 JESD 78, Class II
@@ -32,17 +30,23 @@ JESD 78, Class II
 * IEC 61000-4-2 ESD (B Port)
 – ±8 kV Contact Discharge
 – ±6 kV Air-Gap Discharge
-  
+* 5 sockets (5pin: VCCB GND I/O SDAA SCLA)  for I2CA
+* 5 sockets (5pin: VCCB GND I/O SDAB SCLB)  for I2CB
+* ech socket has one I/O pin for INTERUPT/ALERT...
+* 2 main sockets (12pin for breakout side) 
+* plug and play 
+* pull-up resistors for I2C
+
+---
+
 #####DIMENSIONS:  
   
-Voltage Level Shifter Board: Width **50.623mm**; Length **50.4342mm**   
-voltage Level Translator Chip:	**6.5 x 4.4 x 1.15mm**   
-Height: **1.15mm**  
-Length: **6.5mm**  
+**Voltage Level Shiffter Hexagonal Board:** diameter 50.43mm 
 
 ---  
+
+
 ####**CHIP DETAILS:** 
----  
 
 This sensor board uses the chip [TXS0108e](http://www.ti.com/product/TXS0108E/datasheet/abstract#SCES1289655) from Texas Instruments. This 8-bit non-inverting translator uses two separate configurable power-supply rails. The A port tracks the VCCA pin supply voltage. The VCCA pin accepts any supply voltage between 1.2 V and 3.6 V. The B port tracks the VCCB pin supply voltage. The VCCB pin accepts any supply voltage between 1.65 V and 5.5 V. Two input supply pins allows for low Voltage bidirectional translation between any of the 1.2 V, 1.8 V, 2.5 V, 3.3 V, and 5 V voltage nodes.
 
