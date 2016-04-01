@@ -2,10 +2,6 @@
 ##MyOctopus Open-Source Components
 ---
 ####**DESCRIPTION**   
----  
-  8-Bit Bi-directional, Level-Shifting, Voltage Translator
-for Open-Drain and Push-Pull Applications
-
 
 MyOctopus Voltage Translator transform data signal between two different Voltage levels. Helps to automatically integrates hardware for data streaming. On one side you can connect micro-controller board (Arduino, Edison, Beaglebone, Pi etc) on the other side: sensors, another shiffters, uCs, breakout boards, switches. This board is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)**
 
