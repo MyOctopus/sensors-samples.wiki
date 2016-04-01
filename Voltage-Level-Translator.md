@@ -3,14 +3,16 @@
 ---
 ####**DESCRIPTION**   
 
-MyOctopus Voltage Translator transform data signal between two different Voltage levels. Helps to automatically integrates hardware for data streaming. On one side you can connect micro-controller board (Arduino, Edison, Beaglebone, Pi etc) on the other side: sensors, another shiffters, uCs, breakout boards, switches. This board is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)**
+MyOctopus Voltage Translator is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)** which transforms data signals between two different Voltage levels. This helps to automatically integrate hardware for data streaming. On one side you can connect a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) on the other side: sensors, shifters, uCs, breakout boards, and switches.  
 
 ---  
   
 ####**WHY BUY THIS BOARD?**  
+---  
+
 
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
-We created it for voltage translation, auto detection of signal type while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals. Has 5 integrated sockets for one BUS. If You are connecting sensors INTERUPT/ALERT/IO pin can be used to communicate with your system.  
+We created it for voltage translation, for auto detection of signal types while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals. It has 5 integrated sockets for one BUS. If you are connecting sensors the INTERUPT/ALERT/IO pin can be used to communicate with your system.  
 
 ---
 
@@ -19,10 +21,8 @@ We created it for voltage translation, auto detection of signal type while we we
 * No Direction-Control Signal Needed
 * Maximum Data Rates [110 Mbps (Push Pull), 1.2 Mbps (Open Drain)]
 * 1.2 V to 3.6 V on A Port and 1.65 V to 5.5 V on B Port (VCCA ≤ VCCB)
-* No Power-Supply Sequencing Required – Either
-VCCA or VCCB Can Be Ramped First
-* Latch-Up Performance Exceeds 100 mA Per
-JESD 78, Class II
+* No Power-Supply Sequencing Required – Either VCCA or VCCB Can Be Ramped First
+* Latch-Up Performance Exceeds 100 mA Per JESD 78, Class II
 * ESD Protection Exceeds JESD 22 (A Port)
 – 2000 V Human Body Model (A114-B)
 – 150 V Machine Model (A115-A)
@@ -40,15 +40,16 @@ JESD 78, Class II
 ---
 
 #####DIMENSIONS:  
-  
-**Voltage Level Shiffter Hexagonal Board:** diameter 50.43mm 
+---  
+    
+**Voltage Level Shifter Hexagonal Board:** diameter 50.43mm 
 
 ---  
 
 
 ####**CHIP DETAILS:** 
 
-The TXS0108E device is a directionless voltage-level translator specifically designed for translating logic voltage
+The TXS0108E device is a direction-less voltage-level translator specifically designed for translating logic voltage
 levels. The A-port accepts I/O voltages ranging from 1.2 V to 3.6 V. The B-port accepts I/O voltages from 1.65 V
 to 5.5 V. The device uses pass gate architecture with edge rate accelerators (one shots) to improve the overall
 data rate. The pull-up resistors, commonly used in open-drain applications, have been conveniently integrated so
@@ -75,6 +76,8 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 ---  
   
 #####CHIP SPECS:  
+---  
+  
   
 [datasheet TXS0108e](http://www.ti.com/lit/ds/symlink/txs0108e.pdf)  
   
@@ -90,18 +93,21 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 ####LINKS  
 --  
   
-If you have any questions about your purchase please contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the contact box.  
+####If you have any questions about your purchase please contact on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the contact box.  
 
 * [datasheet TXS0108e](http://www.ti.com/lit/ds/symlink/txs0108e.pdf)  
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-voltage-level-translator-txs0108e)  
 * [Hackaday](https://hackaday.io/MyOctopus) 
+* More info on [i2c BUS](http://www.i2c-bus.org/)  
+* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
+* Tutorials coming soon - STAY TUNED!  
   
+---
 ---  
   
->_We want to know what you think of our parts and would LOVE to see what you make with them!  Post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1) and please give us a follow too. Thanks!_   
-
+####We want to know what you think of our parts and would LOVE to see what you make with them!   
+#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
+####Please give us a follow too. Thanks!  
+  
 ---  
-
-##SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH  
-![](http://i.imgur.com/OnNBt0M.png)  
