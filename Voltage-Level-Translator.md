@@ -45,7 +45,7 @@ We created it for voltage translation, for auto detection of signal types while 
 **Voltage Level Shifter Hexagonal Board:** diameter 50.43mm 
 
 ---  
----
+
 
 ####PINOUT AND ADDRESSES:   
 
