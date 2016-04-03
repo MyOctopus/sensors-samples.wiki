@@ -8,7 +8,6 @@ MyOctopus Voltage Translator is a **[Logic Function Voltage Level Translator](ht
 ---  
   
 ####**WHY BUY THIS BOARD?**  
----  
 
 
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
@@ -40,7 +39,6 @@ We created it for voltage translation, for auto detection of signal types while 
 ---
 
 #####DIMENSIONS:  
----  
     
 **Voltage Level Shifter Hexagonal Board:** diameter 50.43mm 
 
@@ -48,7 +46,6 @@ We created it for voltage translation, for auto detection of signal types while 
 
 ####SCHEMATIC 
 
----
 
 ![schematic MO Shiffter Rev 1](http://i.imgur.com/6hK56vv.png)  
 
