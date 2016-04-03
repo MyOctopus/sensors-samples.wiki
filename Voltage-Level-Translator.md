@@ -46,6 +46,13 @@ We created it for voltage translation, for auto detection of signal types while 
 
 ---  
 
+####SCHEMATIC 
+
+---
+
+![schematic MO Shiffter Rev 1](http://i.imgur.com/6hK56vv.png)  
+
+---
 
 ####PINOUT AND ADDRESSES:   
 
