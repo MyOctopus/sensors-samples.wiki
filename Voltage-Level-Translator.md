@@ -51,12 +51,12 @@ We created it for voltage translation, for auto detection of signal types while 
 
 ---
 
-####PINOUT AND ADDRESSES:   
+####PINOUT  
 
 ![Pinout Diag MO Shiffter Rev 1](http://i.imgur.com/hcbLSyn.jpg)  
 
 
-
+PCB has two solder jumpers, when soldered enable mode is selected 
 
 ---
 
