@@ -3,7 +3,7 @@
 ---
 ####**DESCRIPTION**   
 
-MyOctopus Voltage Translator is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)** which transforms data signals between two different Voltage levels. This helps to automatically integrate hardware for data streaming. On one voltage side level you can connect a micro-controller board (Arduino, Edison, Beaglebone, Pi etc) you can connect sensors, shifters, uCs, breakout boards, and switches on other voltage levels.  
+MyOctopus Voltage Translator is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)** which transforms data signals between two different Voltage levels. This helps to automatically integrate hardware for data streaming. On one voltage side level you can connect a computer-on-module or development board or micro-controller (Arduino, Edison, Beaglebone, Pi etc) you can connect sensors, shifters, uCs, breakout boards, and switches on other voltage levels.  
 
 ---  
   
