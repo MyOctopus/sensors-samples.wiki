@@ -8,9 +8,8 @@
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a computer-on-module or development board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board can measure pressure 300 … 1100 hPa.
   
 ---
-####WHY BUY THIS BOARD?  
+####ABOUT THIS BREAKOUT BOARD  
 ---  
- 
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it to allow our AI / ML to monitor the air pressure in the environment and to easily access and store data readouts from the sensors.
 
