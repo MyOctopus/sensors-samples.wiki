@@ -1,21 +1,18 @@
 ----
-##MyOctopus Open-Source Components
+## MyOctopus Open-Source Components
 ---
-####**DESCRIPTION**   
+#### **DESCRIPTION**   
 
 MyOctopus Voltage Translator is a **[Logic Function Voltage Level Translator](https://en.wikipedia.org/wiki/Logic_level)** which transforms data signals between two different Voltage levels. This helps to automatically integrate hardware for data streaming. On one voltage side level you can connect a computer-on-module or development board or micro-controller (Arduino, Edison, Beaglebone, Pi etc) on the other you can connect sensors, shifters, uCs, breakout boards, and switches on other voltage levels.  
 
 ---  
-  
-####**WHY BUY THIS BOARD?**  
-
 
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it for voltage translation, for auto detection of signal types while we were building our [MyOctopus](www.myoctopus.io) fully open source Smart-home platform. Is designed to connect two I2C and 12 other data signals. It has 5 integrated sockets for one BUS. If you are connecting sensors the INTERUPT/ALERT/IO pin can be used to communicate with your system.  
 
 ---
 
-#####FEATURES:
+##### FEATURES:
 
 * No Direction-Control Signal Needed
 * Maximum Data Rates [110 Mbps (Push Pull), 1.2 Mbps (Open Drain)]
@@ -38,20 +35,20 @@ We created it for voltage translation, for auto detection of signal types while 
 
 ---
 
-#####DIMENSIONS:  
+##### DIMENSIONS:  
     
 **Voltage Level Shifter Hexagonal Board:** diameter 50.43mm 
 
 ---  
 
-####SCHEMATIC 
+#### SCHEMATIC 
 
 
 ![schematic MO Shiffter Rev 1](http://i.imgur.com/6hK56vv.png)  
 
 ---
 
-####PINOUT  
+#### PINOUT  
 
 ![Pinout Diag MO Shiffter Rev 1](http://i.imgur.com/hcbLSyn.jpg)  
 
@@ -60,7 +57,7 @@ PCB has two solder jumpers, when soldered enable mode is selected
 
 ---
 
-####**CHIP DETAILS:** 
+#### **CHIP DETAILS:** 
 
 The TXS0108E device is a direction-less voltage-level translator specifically designed for translating logic voltage
 levels. The A-port accepts I/O voltages ranging from 1.2 V to 3.6 V. The B-port accepts I/O voltages from 1.65 V
@@ -88,7 +85,7 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 
 ---  
   
-#####CHIP SPECS:  
+##### CHIP SPECS:  
 ---  
   
   
@@ -103,13 +100,7 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 
 ---  
   
-####LINKS  
---  
-  
->####If you have any questions about your purchase:  
-> * Please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity)  
-> * Or use the handy Tindie contact box.  
-  
+#### LINKS    
 ---
 
 * [datasheet TXS0108e](http://www.ti.com/lit/ds/symlink/txs0108e.pdf)  
@@ -120,13 +111,4 @@ values for the same size pass-gate transistor, and helps improve simultaneous sw
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
 * Tutorials coming soon - STAY TUNED!  
   
----
-
-  
-####We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
-####Please give us a follow too. Thanks!  
-  
----  
-###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png) 
