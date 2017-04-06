@@ -1,16 +1,16 @@
 
 
-##MyOctopus Open-Source Components
+## MyOctopus Open-Source Components  
+--  
+
 MyOctopus Barometric Air Pressure Sensor BMP280 (Barometric Sensor) - 300 … 1100 hPa - 1.71V - 4.25V - I2C: 0x76 0x77 - Accuracy ±0.12 hPa
 
 ---  
 
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a computer-on-module or development board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board can measure pressure 300 … 1100 hPa.
   
----
-####ABOUT THIS BREAKOUT BOARD  
 ---  
-This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
+This is a custom board created for the [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it to allow our AI / ML to monitor the air pressure in the environment and to easily access and store data readouts from the sensors.
 
 * The chip is mounted on a thin light PCB board.
@@ -25,7 +25,7 @@ We created it to allow our AI / ML to monitor the air pressure in the environmen
 
    
 ---
-#####DIMENSIONS:  
+##### DIMENSIONS:  
 ---  
   
 * Octagonal Sensor Board: - Diameter 11mm
@@ -35,7 +35,7 @@ We created it to allow our AI / ML to monitor the air pressure in the environmen
 
 ---
 
-####PINOUT AND ADDRESSES:   
+#### PINOUT AND ADDRESSES:   
 ---  
   
 
@@ -57,7 +57,7 @@ We created it to allow our AI / ML to monitor the air pressure in the environmen
 
 ---
  
-#####CHIP DETAILS:  
+##### CHIP DETAILS:  
 ---  
   
 The BMP280 from Adafruit is an absolute barometric pressure sensor especially designed for mobile
@@ -113,7 +113,7 @@ toys:
 
 ---
 
-#####CHIP SPECS:  
+##### CHIP SPECS:  
 * Pressure range 300 … 1100 hPa (equiv. to +9000…-500 m above/below sea level)
 * Package 8-pin LGA metal-lid Footprint : 2.0 × 2.5 mm², height: 0.95 mm
 * Relative accuracy ±0.12 hPa, equiv. to ±1 m (950 … 1050hPa @25°C)
@@ -128,7 +128,7 @@ toys:
 
 ---
 
-####EXAMPLES  
+#### EXAMPLES  
 ---  
   
 * Drone senses 
@@ -140,10 +140,8 @@ toys:
 * Vertical velocity indication (e.g. rise/sink speed)
   
 ---  
-####LINKS  
+#### LINKS  
 ---  
-  
-####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
   
 * [datasheet BMP280](http://www.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)   
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
@@ -154,12 +152,5 @@ toys:
 * Tutorials coming soon - STAY TUNED!  
   
 ---  
-  
-####We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
-####Please give us a follow too. Thanks!  
-  
----  
 
-###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
