@@ -5,7 +5,7 @@
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a computer-on-module or development board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor humidity and temperature in the environment.  
   
 ---
-####WHY BUY THIS BOARD?  
+#### WHY BUY THIS BOARD?  
 ---  
   
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
@@ -18,14 +18,14 @@ We created it to measure and monitor humidity and temperature in the environment
 * Supply Voltage 3 V to 5 V
   
 ---
-####DIMENSIONS:  
+#### DIMENSIONS:  
   
 **Humidity Chip:** HDC1000  - 2.04 mm x 1.59 mm  
 **Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm  
 **Octagonal Sensor Board:**  - Diameter 11mm    
 
 ---  
-####PINOUT AND ADDRESSES:   
+#### PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO HumTemp Rev 1](http://i.imgur.com/VTNGl2C.png)  
   
@@ -48,7 +48,7 @@ We created it to measure and monitor humidity and temperature in the environment
   
 ---  
     
-#####CHIP DETAILS:  
+##### CHIP DETAILS:  
   
 The HDC1000 is a digital humidity sensor with
 integrated temperature sensor that provides excellent
@@ -72,7 +72,7 @@ evaluated in a humidity chamber.
 ![Application Curve MO HumTemp Rev 1](http://i.imgur.com/IcEb63w.png)  
   
 ---
-#####CHIP SPECS:  
+##### CHIP SPECS:  
 
 * Supply Voltage 3 V to 5 V
 * 14 Bit Measurement Resolution
@@ -88,7 +88,7 @@ evaluated in a humidity chamber.
 ---    
 
   
-####EXAMPLES:  
+#### EXAMPLES:  
   
 ---  
   
@@ -103,28 +103,24 @@ evaluated in a humidity chamber.
 * Mobile Devices  
   
 ---   
-####LINKS  
----  
-   
-####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
-   
+#### LINKS  
+---    
 
 * [datasheet HDC1000](http://www.ti.com/lit/ds/symlink/hdc1000.pdf) 
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-humidity-temperature-sensor-rev-1)  
 * [Hackaday](https://hackaday.io/MyOctopus)  
 * More info on [i2c BUS](http://www.i2c-bus.org/)  
-* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
-* Tutorials coming soon - STAY TUNED!  
+* Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)   
   
 ---  
   
-####We want to know what you think of our parts and would LOVE to see what you make with them!   
+#### We want to know what you think of our parts and would LOVE to see what you make with them!   
 #### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
-####Please give us a follow too. Thanks!  
+#### Please give us a follow too. Thanks!  
   
 ---  
   
 
-###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
+### SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)  
