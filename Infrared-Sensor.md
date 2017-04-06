@@ -1,15 +1,13 @@
 ----
 
-##MyOctopus Open-Source Components  
+## MyOctopus Open-Source Components  
   
 ---
   
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/)) components which easily connect to a computer-on-module or development board Arduino, Edison, Beaglebone, Pi etc.) to quickly give your project senses.  This sensor board will measure the ambient temperature in a room, and can be configured with temperature threshold ranges (THIGH and TLOW).  
   
---- 
-
-#####WHY BUY THIS BOARD?  
-This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform. 
+---  
+This is a custom board created for the [MyOctopus Smart Home](www.myoctopus.io) platform. 
 We created it to allow our AI / ML to monitor the ambient temperature in the environment and to easily access and store data readouts from the sensors. 
 
 * The chip is mounted on a thin light PCB board.
@@ -20,13 +18,13 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 * Supply: 2.5 V to 5.5 V
   
 ---  
-####DIMENSIONS:
+#### DIMENSIONS:
 **Octagonal Sensor Board:**  - Diameter 11mm  
 **Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm    
 **TMP007:** 1.90 mm × 1.90 mm  
   
 ---
-####PINOUT AND ADDRESSES:   
+#### PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO TMP007 Rev 1](http://i.imgur.com/js6Nvqk.jpg)  
 
@@ -48,7 +46,7 @@ We created it to allow our AI / ML to monitor the ambient temperature in the env
 
 
 ---
-#####CHIP DETAILS:  
+##### CHIP DETAILS:  
   
 * [datasheet SBOU143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf)
@@ -82,7 +80,7 @@ by the TMP007 is within a FOV (θ) = 90°.
   
 
 ---    
-#####CHIP SPECS:  
+##### CHIP SPECS:  
 
 * Integrated MEMS Thermopile for Noncontact Temperature Sensing
 * 14-Bit Local Temperature Sensor for Cold Junction Reference
@@ -102,7 +100,7 @@ by the TMP007 is within a FOV (θ) = 90°.
 
   
 ---
-####EXAMPLES  
+#### EXAMPLES  
 
 * Drone senses 
 * Noncontact Temperature Sensing
@@ -112,10 +110,8 @@ by the TMP007 is within a FOV (θ) = 90°.
 * Flame Detection
 
 ---  
-####LINKS  
+#### LINKS  
 ---  
-  
-####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
   
 * [datasheet SBOU143b](http://www.ti.com/lit/ug/sbou143b/sbou143b.pdf)
 * [datasheet TMP007](http://www.ti.com/lit/ds/symlink/tmp007.pdf) 
@@ -124,15 +120,7 @@ by the TMP007 is within a FOV (θ) = 90°.
 * [Hackster.io](https://www.hackster.io/myoctopus1/products/myoctopus-infrared-sensor-tmp007)  
 * More info on [i2c BUS](http://www.i2c-bus.org/)  
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
-* Tutorials coming soon - STAY TUNED!  
-  
----
+
 ---  
-  
-####We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
-####Please give us a follow too. Thanks!  
-  
----  
-###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
+
 ![](http://i.imgur.com/OnNBt0M.png)
