@@ -127,13 +127,5 @@ The INT pin has an open-drain output, which requires the use of a pull-up resist
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
   
 ---
----  
-  
-####We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
-####Please give us a follow too. Thanks!  
-  
----  
 
-###SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)
