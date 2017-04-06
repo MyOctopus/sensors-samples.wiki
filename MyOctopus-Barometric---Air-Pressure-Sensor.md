@@ -1,7 +1,8 @@
 
 
 ## MyOctopus Open-Source Components  
---  
+  
+
 
 MyOctopus Barometric Air Pressure Sensor BMP280 (Barometric Sensor) - 300 … 1100 hPa - 1.71V - 4.25V - I2C: 0x76 0x77 - Accuracy ±0.12 hPa
 
