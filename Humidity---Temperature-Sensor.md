@@ -1,14 +1,10 @@
-##MyOctopus Open-Source Components
+## MyOctopus Open-Source Components
 
 
 ---
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a computer-on-module or development board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor humidity and temperature in the environment.  
   
----
-#### WHY BUY THIS BOARD?  
----  
-  
-This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
+This is a custom board created for the [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it to measure and monitor humidity and temperature in the environment. (see examples below for more ideas).  
   
 * The chip is mounted on a thin light PCB board.
@@ -114,13 +110,5 @@ evaluated in a humidity chamber.
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)   
   
 ---  
-  
-#### We want to know what you think of our parts and would LOVE to see what you make with them!   
-#### Simply post a project using our parts on [Hackaday](https://hackaday.io/MyOctopus) or [Hackster.io](https://www.hackster.io/myoctopus1)  
-#### Please give us a follow too. Thanks!  
-  
----  
-  
 
-### SUPERCHARGE YOUR ELECTRONIC PROJECTS WITH
 ![](http://i.imgur.com/OnNBt0M.png)  
