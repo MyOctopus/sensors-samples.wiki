@@ -1,13 +1,13 @@
 
 
-##MyOctopus Open-Source Components
+## MyOctopus Open-Source Components
 
 
 ---
 MyOctopus sensor boards are easy connect (via [I2C BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a computer-on-module or development board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will measure and monitor the frequency of light in an indoor environment.  
   
 ---
-####**WHY BUY THIS BOARD?**  
+#### **WHY BUY THIS BOARD?**  
 ---  
   
 It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open Source Smart Home platform.  It measures the light modulation and light levels in your environment, enabling you to schedule and control electric lights. We created it to measure and monitor the frequency of light in an indoor environment (see examples below for more ideas).  
@@ -23,7 +23,7 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 * Measurements: 0.01 lux to 83k lux
   
 ---  
-####DIMENSIONS:  
+#### DIMENSIONS:  
 
   **Octagonal Sensor Board:**  - Diameter 11mm  
   **Resistors / Capacitors:** "0201"  - 0.6 mm × 0.3 mm   
@@ -31,7 +31,7 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 
 ---
 
-####PINOUT AND ADDRESSES:   
+#### PINOUT AND ADDRESSES:   
 
 ![Pinout Diag MO OPT3001 Rev 1](http://i.imgur.com/R0fNPe3.jpg)  
 **an example shows that 0x47 addr is selected**
@@ -53,7 +53,7 @@ It is a custom board created for our [MyOctopus](http://www.myoctopus.io) Open S
 The state of the ADDR point is sampled on every bus communication and must be driven or connected to the desired level before any activity on the interface occurs. Only one ADR point must be soldered before initiating I2C.  
 
 ---
-####**CHIP DETAILS:**  
+#### **CHIP DETAILS:**  
 
 This sensor board uses the chip [OPT3001](http://www.ti.com/product/opt3001/technicaldocuments?HQS=TI-null-null-octopart-df-pf-null-wwe) from Texas Instruments. The OPT3001 is a sensor that measures the intensity of visible light. The spectral response of the sensor tightly matches the photopic response of the human eye and includes significant infrared rejection.
 ![Spectral Responce OPT3001 Rev 1](http://i.imgur.com/xvNxe4r.png) 
@@ -87,7 +87,7 @@ The INT pin has an open-drain output, which requires the use of a pull-up resist
 
 
 ---
-#####CHIP Features:  
+##### CHIP Features:  
 
 * Precision Optical Filtering to Match Human Eye: – Rejects > 99% (typ) of IR
 * Automatic Full-Scale Setting Feature Simplifies Software and Ensures Proper Configuration
@@ -105,7 +105,7 @@ The INT pin has an open-drain output, which requires the use of a pull-up resist
    
   
 ---
-####EXAMPLES  
+#### EXAMPLES  
 * Drone senses 
 * Display Backlight Controls
 * Lighting Control Systems
@@ -118,18 +118,15 @@ The INT pin has an open-drain output, which requires the use of a pull-up resist
   
   
 ---  
-####LINKS  
+#### LINKS  
 ---  
-  
-####If you have any questions about your purchase please contact us on the Tindie Community [Forum](http://discuss.tindie.com/users/myoctopus/activity) or use the handy Tindie contact box.  
-  
-* [datasheet]()  
+ 
+* [datasheet](http://www.ti.com/lit/ds/symlink/opt3001.pdf)    
 * [python-mraa-samples](https://github.com/MyOctopus/sensors-samples) -> python examples for Intel Edison and MyOctopus Sensor Boards  
 * [Hackaday](https://hackaday.io/MyOctopus)
 * [Hackster.io](https://www.hackster.io/myoctopus1)  
 * More info on [i2c BUS](http://www.i2c-bus.org/)  
 * Understanding the I2C Bus - Texas Instruments Guide [PDF](http://www.ti.com/lit/an/slva704/slva704.pdf)  
-* Tutorials coming soon - STAY TUNED!  
   
 ---
 ---  
