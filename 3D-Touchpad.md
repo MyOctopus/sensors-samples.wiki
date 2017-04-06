@@ -1,13 +1,11 @@
 
 
-##MyOctopus Open-Source Components
+## MyOctopus Open-Source Components
 
 
 ---
 MyOctopus sensor boards are easy connect (via [i2c BUS](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/) components which easily connect to a computer-on-module or development board (Arduino, Edison, Beaglebone, Pi etc) to quickly give your project senses. This sensor board will   
-  
----
-#####WHY BUY THIS BOARD?
+
 This is a custom board created for our [MyOctopus Smart Home](www.myoctopus.io) platform.  
 We created it to ________ (see examples below for more ideas).  
 It measures ______
@@ -17,12 +15,12 @@ It measures ______
 * This sensor board has 4 addresses open, so you can connect directly on one to the i2C BUS, allowing easy data streaming.  
   
 ---  
-#####CHIP DETAILS:
+##### CHIP DETAILS:
 This sensor board uses the chip   .  
 The chip does .  
    
 ---
-#####CHIP SPECS:  
+##### CHIP SPECS:  
   
 [datasheet]()   
 
