@@ -4,7 +4,7 @@
 * [Hardware Home](https://github.com/MyOctopus/sensors-samples/wiki)  
   
 ---    
-######SENSORS
+###### SENSORS
 ---  
   
 * [Humidity / Temperature Sensor](https://github.com/MyOctopus/sensors-samples/wiki/Humidity---Temperature-Sensor)
@@ -15,13 +15,13 @@
 * [Gyroscope / Accelerometer](https://github.com/MyOctopus/sensors-samples/wiki/Gyroscope---Accelerometer)
   
 ---
-######COMPONENTS
+###### COMPONENTS
 ---
   
 * [Voltage Level Shifter](https://github.com/MyOctopus/sensors-samples/wiki/Voltage-Level-Translator)
 
 ---
-######BREAKOUT BOARDS
+###### BREAKOUT BOARDS
 ---
 *  [Mainboard A]()
 *  [Mainboard B]()  
